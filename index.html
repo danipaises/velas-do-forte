@@ -1,0 +1,961 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pousada Velas do Forte | Cabo Frio – RJ · Reserve Direto com 10% OFF no PIX</title>
+  <meta name="description" content="Pousada aconchegante no coração do Braga, a 10 minutos a pé da Praia do Forte. Piscina, Jacuzzi para 7 lugares, café da manhã grátis e 10% OFF reservando direto no PIX." />
+  <meta name="theme-color" content="#092635" />
+
+  <!-- OpenGraph / Social Preview -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://danipaises.github.io/velas-do-forte/" />
+  <meta property="og:title" content="Pousada Velas do Forte | Cabo Frio – RJ" />
+  <meta property="og:description" content="A 10 min da Praia do Forte, piscina, jacuzzi para 7 lugares e café da manhã grátis. Reserve direto no WhatsApp com 10% OFF no PIX ou até 3x sem juros!" />
+  <meta property="og:image" content="https://danipaises.github.io/velas-do-forte/assets/img/fachada-principal.jpg" />
+
+  <!-- Inline SVG Favicon inspired by the official Pousada facade emblem -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23bfe7ed'/%3E%3Cg fill='none' stroke='%23092635' stroke-width='3.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M13 18h24c8 0 13 4 16 7-3 3-8 7-16 7H13c-1.5 0-2-2-2-7s.5-7 2-7Z'/%3E%3Cpath d='M20 19v12M29 19v12M38 20v10M12 25h39'/%3E%3Cpath d='M11 41c5-4 10-4 15 0s10 4 15 0 10-4 12 0' stroke='%230f6f87'/%3E%3Cpath d='M11 49c5-4 10-4 15 0s10 4 15 0 10-4 12 0' stroke='%230f6f87'/%3E%3C/g%3E%3C/svg%3E" />
+
+  <!-- Google Fonts: Fraunces (Display) & Plus Jakarta Sans (UI) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,700;1,9..144,500;1,9..144,600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/style.css" />
+
+  <!-- Schema.org Structured Data (Local SEO for Google Search & Maps) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BedAndBreakfast",
+    "name": "Pousada Velas do Forte",
+    "alternateName": "Velas do Forte Cabo Frio",
+    "description": "Pousada aconchegante no coração do Braga em Cabo Frio, a 10 minutos a pé da Praia do Forte, com piscina, jacuzzi para 7 lugares e café da manhã grátis.",
+    "telephone": "+55-22-2041-7126",
+    "priceRange": "$$",
+    "checkinTime": "14:00",
+    "checkoutTime": "12:00",
+    "petsAllowed": true,
+    "numberOfRooms": 9,
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Av. Vereador Antônio Ferreira dos Santos, 375",
+      "addressLocality": "Cabo Frio",
+      "addressRegion": "RJ",
+      "postalCode": "28908-200",
+      "addressCountry": "BR"
+    },
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": -22.890946,
+      "longitude": -42.031222
+    },
+    "aggregateRating": {
+      "@type": "AggregateRating",
+      "ratingValue": "9.1",
+      "bestRating": "10",
+      "ratingCount": "348"
+    },
+    "sameAs": [
+      "https://www.facebook.com/pousadavelasdofortecf",
+      "https://www.instagram.com/pousadavelasdofortecf"
+    ]
+  }
+  </script>
+</head>
+<body>
+
+  <!-- ================= TOP DIRECT-BOOKING RIBBON ================= -->
+  <div class="top-ribbon">
+    <div class="container top-ribbon__inner">
+      <div class="top-ribbon__perks">
+        <span class="top-ribbon__item">
+          <span class="top-ribbon__dot"></span>
+          <span data-i18n="ribbonPix">10% OFF no PIX reservando direto</span>
+        </span>
+        <span class="top-ribbon__item">
+          <span class="top-ribbon__dot"></span>
+          <span data-i18n="ribbonCard">Até 3x sem juros no cartão</span>
+        </span>
+        <span class="top-ribbon__item">
+          <span class="top-ribbon__dot"></span>
+          <span data-i18n="ribbonKids">Crianças até 4 anos grátis</span>
+        </span>
+      </div>
+      <a href="#reservar" class="top-ribbon__cta" data-i18n="ribbonCta">Cotar no WhatsApp →</a>
+    </div>
+  </div>
+
+  <!-- ================= STICKY HEADER ================= -->
+  <header class="site-header" id="siteHeader">
+    <div class="container site-header__inner">
+      <a href="#inicio" class="brand" aria-label="Pousada Velas do Forte">
+        <span class="brand__mark" aria-hidden="true">
+          <svg viewBox="0 0 100 74" fill="none" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 10 L58 10 C74 10 84 18 90 23 C84 28 74 36 58 36 L12 36 C9 36 8 33 8 23 C8 13 9 10 12 10 Z" stroke="#092635" stroke-width="5.2"/>
+            <line x1="25" y1="11" x2="25" y2="35" stroke="#092635" stroke-width="4.5"/>
+            <line x1="42" y1="11" x2="42" y2="35" stroke="#092635" stroke-width="4.5"/>
+            <line x1="59" y1="12" x2="59" y2="34" stroke="#092635" stroke-width="4.5"/>
+            <line x1="10" y1="23" x2="86" y2="23" stroke="#092635" stroke-width="4"/>
+            <path d="M8 50 C18 42, 26 42, 36 50 C46 58, 54 58, 64 50 C74 42, 82 42, 92 50" stroke="#0f6f87" stroke-width="5.2"/>
+            <path d="M8 63 C18 55, 26 55, 36 63 C46 71, 54 71, 64 63 C74 55, 82 55, 92 63" stroke="#0f6f87" stroke-width="5.2"/>
+          </svg>
+        </span>
+        <span class="brand__text">
+          <span class="brand__eyebrow">Pousada</span>
+          <span class="brand__name">Velas do Forte</span>
+        </span>
+      </a>
+
+      <nav class="nav-desktop" aria-label="Navegação principal">
+        <a href="#suites" data-i18n="navSuites">Suítes</a>
+        <a href="#estrutura" data-i18n="navStructure">Lazer &amp; Café</a>
+        <a href="#galeria" data-i18n="navGallery">Galeria</a>
+        <a href="#avaliacoes" data-i18n="navReviews">Avaliações</a>
+        <a href="#localizacao" data-i18n="navLocation">Localização</a>
+        <a href="#duvidas" data-i18n="navFaq">Dúvidas</a>
+      </nav>
+
+      <div class="header-actions">
+        <div class="lang-switch" role="group" aria-label="Selecionar idioma">
+          <button type="button" class="lang-btn is-active" data-lang="pt" aria-pressed="true">PT</button>
+          <button type="button" class="lang-btn" data-lang="es" aria-pressed="false">ES</button>
+          <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
+        </div>
+
+        <a href="#reservar" class="btn btn--whatsapp btn--sm btn--header-cta">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.5 0 .16 5.34.16 11.9c0 2.1.55 4.14 1.59 5.95L0 24l6.33-1.66a11.86 11.86 0 0 0 5.73 1.46h.01c6.56 0 11.9-5.34 11.9-11.9 0-3.18-1.24-6.17-3.45-8.42Zm-8.46 18.3h-.01a9.87 9.87 0 0 1-5.04-1.38l-.36-.21-3.76.99 1-3.66-.24-.38a9.85 9.85 0 0 1-1.51-5.24c0-5.45 4.44-9.89 9.9-9.89 2.64 0 5.13 1.03 7 2.9a9.82 9.82 0 0 1 2.9 7c0 5.45-4.44 9.88-9.88 9.88Zm5.42-7.4c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.64.08-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.48-1.76-1.66-2.06-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.08-.8.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.21 3.08c.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.3.17-1.42-.07-.12-.27-.2-.57-.35Z"/></svg>
+          <span data-i18n="navReserve">Reservar Direto</span>
+        </a>
+
+        <button type="button" class="menu-toggle" id="menuToggle" aria-label="Abrir menu">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
+    <div class="mobile-drawer__backdrop" id="drawerBackdrop"></div>
+    <aside class="mobile-drawer__panel" aria-label="Menu móvel">
+      <div class="mobile-drawer__head">
+        <span class="brand__name">Velas do Forte</span>
+        <button type="button" class="mobile-drawer__close" id="drawerClose" aria-label="Fechar menu">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+        </button>
+      </div>
+      <nav class="mobile-drawer__links">
+        <a href="#suites" data-i18n="navSuites">Suítes</a>
+        <a href="#estrutura" data-i18n="navStructure">Lazer &amp; Café</a>
+        <a href="#galeria" data-i18n="navGallery">Galeria</a>
+        <a href="#avaliacoes" data-i18n="navReviews">Avaliações</a>
+        <a href="#localizacao" data-i18n="navLocation">Localização</a>
+        <a href="#duvidas" data-i18n="navFaq">Dúvidas</a>
+      </nav>
+      <div class="mobile-drawer__footer">
+        <a href="#reservar" class="btn btn--whatsapp" data-i18n="heroCtaPrimary">Cotar direto no WhatsApp</a>
+        <a href="tel:+552220417126" class="btn btn--outline btn--sm">Tel: (22) 2041-7126</a>
+      </div>
+    </aside>
+  </div>
+
+  <main id="inicio">
+
+    <!-- ================= HERO SECTION ================= -->
+    <section class="hero">
+      <div class="container">
+        <div class="hero__grid">
+          <div class="hero__copy">
+            <div class="hero__badges">
+              <span class="pill pill--gold" data-i18n="heroBadgeRating">★ 9,1 / 10 · 348 avaliações</span>
+              <span class="pill pill--ocean" data-i18n="heroBadgeBeach">10 min a pé da Praia do Forte</span>
+            </div>
+
+            <h1 class="hero__title" data-i18n-html="heroTitle">
+              Seu refúgio perto do mar no <em>coração do Braga</em>
+            </h1>
+
+            <p class="hero__subtitle" data-i18n="heroSubtitle">
+              Apenas 9 suítes com clima acolhedor e familiar em Cabo Frio. Aproveite nossa piscina, jacuzzi para 7 lugares e café da manhã grátis — com condições exclusivas reservando direto pelo WhatsApp.
+            </p>
+
+            <div class="hero__offers">
+              <div class="offer-chip">
+                <span class="offer-chip__icon">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 2 2 12l10 10 10-10L12 2Z"/><path d="M8.5 12h7"/></svg>
+                </span>
+                <div>
+                  <strong data-i18n="heroOfferPixTitle">10% OFF no PIX</strong>
+                  <span data-i18n="heroOfferPixDesc">Desconto exclusivo reserva direta</span>
+                </div>
+              </div>
+              <div class="offer-chip">
+                <span class="offer-chip__icon offer-chip__icon--gold">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="2" y="5" width="20" height="14" rx="2"/><line x1="2" y1="10" x2="22" y2="10"/></svg>
+                </span>
+                <div>
+                  <strong data-i18n="heroOfferCardTitle">3x sem juros</strong>
+                  <span data-i18n="heroOfferCardDesc">Parcelamento no cartão de crédito</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="hero__cta-row">
+              <a href="#reservar" class="btn btn--whatsapp btn--lg">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.5 0 .16 5.34.16 11.9c0 2.1.55 4.14 1.59 5.95L0 24l6.33-1.66a11.86 11.86 0 0 0 5.73 1.46h.01c6.56 0 11.9-5.34 11.9-11.9 0-3.18-1.24-6.17-3.45-8.42Zm-8.46 18.3h-.01a9.87 9.87 0 0 1-5.04-1.38l-.36-.21-3.76.99 1-3.66-.24-.38a9.85 9.85 0 0 1-1.51-5.24c0-5.45 4.44-9.89 9.9-9.89 2.64 0 5.13 1.03 7 2.9a9.82 9.82 0 0 1 2.9 7c0 5.45-4.44 9.88-9.88 9.88Z"/></svg>
+                <span data-i18n="heroCtaPrimary">Cotar direto no WhatsApp</span>
+              </a>
+              <a href="#suites" class="btn btn--outline btn--lg" data-i18n="heroCtaSecondary">Conhecer as Suítes</a>
+            </div>
+
+            <div class="hero__micro-trust">
+              <span>
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#0f6f87" stroke-width="2.4"><polyline points="20 6 9 17 4 12"/></svg>
+                <span data-i18n="heroTrust1">Café da manhã grátis (8h às 10h)</span>
+              </span>
+              <span>
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#0f6f87" stroke-width="2.4"><polyline points="20 6 9 17 4 12"/></svg>
+                <span data-i18n="heroTrust2">Crianças até 4 anos grátis</span>
+              </span>
+              <span>
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#0f6f87" stroke-width="2.4"><polyline points="20 6 9 17 4 12"/></svg>
+                <span data-i18n="heroTrust3">Pet de pequeno porte bem-vindo</span>
+              </span>
+            </div>
+          </div>
+
+          <!-- Editorial Real Photo Collage -->
+          <div class="hero__media">
+            <div class="hero-photo hero-photo--main" data-lightbox-src="assets/img/piscina-jacuzzi.jpg" role="button" tabindex="0">
+              <div class="hero__floating-badge">
+                <span class="hero__score-box">9,1</span>
+                <div>
+                  <strong data-i18n="heroScoreTitle">Estadia Excepcional</strong>
+                  <span data-i18n="heroScoreSub">348 avaliações verificadas</span>
+                </div>
+              </div>
+              <img src="assets/img/piscina-jacuzzi.jpg" alt="Piscina ao ar livre e Jacuzzi 7 lugares — Pousada Velas do Forte" fetchpriority="high" />
+              <div class="hero-photo__caption">
+                <div>
+                  <strong data-i18n="heroCapMainTitle">Piscina &amp; Jacuzzi 7 lugares</strong>
+                  <small data-i18n="heroCapMainSub">Área comum ensolarada</small>
+                </div>
+              </div>
+            </div>
+
+            <div class="hero-photo" data-lightbox-src="assets/img/fachada-principal.jpg" role="button" tabindex="0">
+              <img src="assets/img/fachada-principal.jpg" alt="Fachada Pousada Velas do Forte — Braga, Cabo Frio" fetchpriority="high" />
+              <div class="hero-photo__caption">
+                <div>
+                  <strong data-i18n="heroCapFacadeTitle">Fachada · Braga, nº 375</strong>
+                  <small data-i18n="heroCapFacadeSub">A 10 min da Praia do Forte</small>
+                </div>
+              </div>
+            </div>
+
+            <div class="hero-photo" data-lightbox-src="assets/img/cafe-buffet.jpg" role="button" tabindex="0">
+              <img src="assets/img/cafe-buffet.jpg" alt="Café da manhã grátis — Pousada Velas do Forte" />
+              <div class="hero-photo__caption">
+                <div>
+                  <strong data-i18n="heroCapFoodTitle">Café da Manhã Grátis</strong>
+                  <small data-i18n="heroCapFoodSub">Diariamente das 8h às 10h</small>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Quick Quote Bar -->
+        <div class="quick-bar">
+          <form class="quick-bar__form" id="quickQuoteForm">
+            <div class="field">
+              <label for="quickCheckin" data-i18n="quickCheckin">Check-in (14h)</label>
+              <input type="date" id="quickCheckin" required />
+            </div>
+            <div class="field">
+              <label for="quickCheckout" data-i18n="quickCheckout">Check-out (12h)</label>
+              <input type="date" id="quickCheckout" required />
+            </div>
+            <div class="field">
+              <label for="quickGuests" data-i18n="quickGuests">Hóspedes</label>
+              <select id="quickGuests">
+                <option value="couple" data-i18n="quickGuestOpt1">2 Adultos (Casal)</option>
+                <option value="couple_kid" data-i18n="quickGuestOpt2">2 Adultos + 1 Criança</option>
+                <option value="three" data-i18n="quickGuestOpt3">3 Adultos</option>
+                <option value="family" data-i18n="quickGuestOpt4">4 a 5 Pessoas (Família)</option>
+                <option value="solo" data-i18n="quickGuestOpt5">1 Adulto (Solo)</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="quickPayment" data-i18n="quickPayment">Pagamento</label>
+              <select id="quickPayment">
+                <option value="pix" data-i18n="quickPayPix">PIX (10% OFF)</option>
+                <option value="card" data-i18n="quickPayCard">Cartão (3x s/ juros)</option>
+              </select>
+            </div>
+            <button type="submit" class="btn btn--primary" data-i18n="quickBtn">Simular &amp; Cotar</button>
+          </form>
+          <div class="quick-bar__foot">
+            <span data-i18n="quickFootNote">Atendimento humano direto com a recepção — sem taxas de intermediários.</span>
+            <span class="quick-bar__nights" id="quickNightsBadge"></span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= DIRECT BOOKING ADVANTAGES ================= -->
+    <section class="section section--ocean" id="vantagens">
+      <div class="container">
+        <div class="section-head section-head--center reveal">
+          <span class="section-eyebrow" data-i18n="directEyebrow">Vantagem Reserva Direta</span>
+          <h2 class="section-title" data-i18n="directTitle">Por que reservar direto conosco pelo site?</h2>
+          <p class="section-desc" data-i18n="directDesc">
+            Quem reserva direto pelo nosso WhatsApp economiza de verdade, garante atendimento personalizado e ainda aproveita condições que não existem nas plataformas.
+          </p>
+        </div>
+
+        <div class="direct-grid reveal">
+          <article class="direct-card">
+            <span class="direct-card__badge direct-card__badge--gold" data-i18n="directCard1Badge">Mais escolhido</span>
+            <div class="direct-card__icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1"><path d="M12 2 2 12l10 10 10-10L12 2Z"/><path d="M8 12h8"/><path d="M12 8v8"/></svg>
+            </div>
+            <h3 data-i18n="directCard1Title">10% de Desconto no PIX</h3>
+            <p data-i18n="directCard1Desc">Garanta o melhor valor da diária pagando via PIX diretamente com a pousada — sem tarifas extras de sites terceiros.</p>
+          </article>
+
+          <article class="direct-card">
+            <span class="direct-card__badge" data-i18n="directCard2Badge">Facilidade</span>
+            <div class="direct-card__icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1"><rect x="2" y="5" width="20" height="14" rx="2"/><line x1="2" y1="10" x2="22" y2="10"/><line x1="6" y1="15" x2="10" y2="15"/></svg>
+            </div>
+            <h3 data-i18n="directCard2Title">Até 3x sem Juros</h3>
+            <p data-i18n="directCard2Desc">Prefere parcelar sua viagem para Cabo Frio? Na reserva direta você divide em até 3x sem juros no cartão de crédito.</p>
+          </article>
+
+          <article class="direct-card">
+            <span class="direct-card__badge" data-i18n="directCard3Badge">Família &amp; Pets</span>
+            <div class="direct-card__icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg>
+            </div>
+            <h3 data-i18n="directCard3Title">Crianças até 4 anos Grátis</h3>
+            <p data-i18n="directCard3Desc">Pequenos até 4 anos são cortesia na hospedagem, e seu pet de pequeno porte também é bem-vindo para curtir com você.</p>
+          </article>
+
+          <article class="direct-card">
+            <span class="direct-card__badge" data-i18n="directCard4Badge">Atendimento 9,4</span>
+            <div class="direct-card__icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+            </div>
+            <h3 data-i18n="directCard4Title">Contato Direto &amp; Carinho</h3>
+            <p data-i18n="directCard4Desc">Fale direto com a nossa equipe para escolher a suíte ideal, tirar dúvidas sobre vagas e até combinar mimos em datas especiais.</p>
+          </article>
+        </div>
+
+        <div class="direct-banner reveal">
+          <p data-i18n-html="directBannerText">
+            <strong>Dica esperta:</strong> somos uma pousada intimista com apenas <strong>9 suítes</strong>. Em feriados e alta temporada, reserve direto com antecedência para garantir sua vaga com 10% OFF.
+          </p>
+          <a href="#reservar" class="btn btn--whatsapp" data-i18n="directBannerBtn">Garantir minha cotação</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= SUITES & ACCOMMODATIONS ================= -->
+    <section class="section section--sand" id="suites">
+      <div class="container">
+        <div class="filter-bar reveal">
+          <div class="section-head" style="margin-bottom: 0;">
+            <span class="section-eyebrow" data-i18n="suitesEyebrow">Nossas Acomodações</span>
+            <h2 class="section-title" data-i18n="suitesTitle">Suítes pensadas para descanso e conforto</h2>
+            <p class="section-desc" data-i18n="suitesDesc">
+              Quartos novos, limpos e aconchegantes para casais e famílias de até 5 pessoas. Clique em qualquer suíte para ver mais fotos e solicitar sua cotação direta.
+            </p>
+          </div>
+
+          <div class="filter-pills" role="group" aria-label="Filtrar suítes">
+            <button type="button" class="filter-pill is-active" data-suite-filter="all" data-i18n="filterAll">Todas as Suítes (4)</button>
+            <button type="button" class="filter-pill" data-suite-filter="couples" data-i18n="filterCouples">Casais</button>
+            <button type="button" class="filter-pill" data-suite-filter="family" data-i18n="filterFamily">Famílias (até 5)</button>
+            <button type="button" class="filter-pill" data-suite-filter="accessible" data-i18n="filterAccessible">Acessível (PCD)</button>
+          </div>
+        </div>
+
+        <div class="suites-grid reveal" id="suitesGrid"></div>
+
+        <div class="all-suites-bar reveal">
+          <span class="all-suites-bar__label" data-i18n="allSuitesLabel">Em todas as suítes:</span>
+          <div class="all-suites-bar__items" id="allSuitesItems"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= STRUCTURE, LEISURE & BREAKFAST ================= -->
+    <section class="section section--seafoam" id="estrutura">
+      <div class="container">
+        <div class="section-head section-head--center reveal">
+          <span class="section-eyebrow" data-i18n="structureEyebrow">Lazer, Sabor &amp; Comodidade</span>
+          <h2 class="section-title" data-i18n="structureTitle">Tudo para relaxar depois da praia</h2>
+          <p class="section-desc" data-i18n="structureDesc">
+            Comece o dia com um café da manhã caseiro, caminhe até a Praia do Forte e volte para relaxar na piscina ou na nossa jacuzzi para 7 pessoas.
+          </p>
+        </div>
+
+        <div class="bento-grid reveal">
+          <!-- Pool & 7-Seat Jacuzzi -->
+          <article class="bento-card bento-card--wide">
+            <div class="bento-card__media" data-lightbox-src="assets/img/jacuzzi-deck.jpg" role="button" tabindex="0">
+              <img src="assets/img/jacuzzi-deck.jpg" alt="Piscina e Jacuzzi 7 lugares em deck de madeira — Pousada Velas do Forte" loading="lazy" />
+              <span class="bento-card__pill" data-i18n="bentoPoolPill">Área Comum de Lazer</span>
+            </div>
+            <div class="bento-card__body">
+              <h3 data-i18n="bentoPoolTitle">Piscina ao ar livre &amp; Jacuzzi para 7 lugares</h3>
+              <p data-i18n="bentoPoolDesc">Nossa área comum combina piscina refrescante e uma espaçosa jacuzzi de hidromassagem para até 7 pessoas em deck de madeira coberto, perfeita para descansar no fim de tarde em família ou casal.</p>
+              <div class="bento-specs" id="bentoPoolTags"></div>
+            </div>
+          </article>
+
+          <!-- Breakfast -->
+          <article class="bento-card bento-card--tall">
+            <div class="bento-card__media" data-lightbox-src="assets/img/cafe-bolos.jpg" role="button" tabindex="0">
+              <img src="assets/img/cafe-bolos.jpg" alt="Bolos caseiros do café da manhã grátis — Pousada Velas do Forte" loading="lazy" />
+              <span class="bento-card__pill" data-i18n="bentoFoodPill">Incluso na Diária · 8h às 10h</span>
+            </div>
+            <div class="bento-card__body">
+              <h3 data-i18n="bentoFoodTitle">Café da Manhã Grátis e Caseiro</h3>
+              <p data-i18n="bentoFoodDesc">Servido todos os dias das 8h às 10h em nosso salão climatizado: bolos caseiros fresquinhos, pães variados, pão de queijo, ovos, frutas da estação, sucos naturais e café passado na hora.</p>
+              <div class="bento-specs" id="bentoFoodTags"></div>
+            </div>
+          </article>
+
+          <!-- Parking & Solar -->
+          <article class="bento-card bento-card--half">
+            <div class="bento-card__media" data-lightbox-src="assets/img/vista-aerea.jpg" role="button" tabindex="0">
+              <img src="assets/img/vista-aerea.jpg" alt="Vista aérea mostrando estacionamento frontal em 45 graus, garagem interna e painéis solares" loading="lazy" />
+              <span class="bento-card__pill" data-i18n="bentoParkPill">Transparência &amp; Praticidade</span>
+            </div>
+            <div class="bento-card__body">
+              <h3 data-i18n="bentoParkTitle">Estacionamento na Pousada</h3>
+              <p data-i18n="bentoParkDesc">Para sua comodidade, contamos com 4 vagas internas em linha e 3 vagas externas em 45° bem em frente à fachada da pousada, além de fácil acesso às vias do Braga.</p>
+              <div class="bento-specs" id="bentoParkTags"></div>
+            </div>
+          </article>
+
+          <!-- Courtyard & Intimate Vibe -->
+          <article class="bento-card bento-card--half">
+            <div class="bento-card__media" data-lightbox-src="assets/img/patio-jardim.jpg" role="button" tabindex="0">
+              <img src="assets/img/patio-jardim.jpg" alt="Pátio ensolarado com mesas e ombrelone — Pousada Velas do Forte" loading="lazy" />
+              <span class="bento-card__pill" data-i18n="bentoPatioPill">Clima Intimista</span>
+            </div>
+            <div class="bento-card__body">
+              <h3 data-i18n="bentoPatioTitle">Pátio Aconchegante &amp; Ambiente Tranquilo</h3>
+              <p data-i18n="bentoPatioDesc">Com apenas 9 suítes, oferecemos silêncio, segurança e um pátio ensolarado para ler, tomar um café ou relaxar sem a agitação de grandes hotéis.</p>
+              <div class="bento-specs" id="bentoPatioTags"></div>
+            </div>
+          </article>
+        </div>
+
+        <!-- 4 Key Highlights Strip -->
+        <div class="highlights-strip reveal">
+          <div class="highlight-box">
+            <div class="highlight-box__icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1"><circle cx="11" cy="4" r="2"/><circle cx="18" cy="8" r="2"/><circle cx="20" cy="16" r="2"/><path d="M9 10a5 5 0 0 1 5 5v3.5a3.5 3.5 0 0 1-6.84 1.045Q6.52 17.48 4.46 16.84A3.5 3.5 0 0 1 5.5 10Z"/></svg>
+            </div>
+            <div>
+              <h4 data-i18n="hlPetTitle">Pet Friendly (Pequeno Porte)</h4>
+              <p data-i18n="hlPetDesc">Seu amigo de pequeno porte é muito bem-vindo para curtir Cabo Frio com você.</p>
+            </div>
+          </div>
+
+          <div class="highlight-box">
+            <div class="highlight-box__icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1"><circle cx="12" cy="8" r="4"/><path d="M5 20a7 7 0 0 1 14 0"/></svg>
+            </div>
+            <div>
+              <h4 data-i18n="hlKidsTitle">Crianças até 4 anos Grátis</h4>
+              <p data-i18n="hlKidsDesc">Cortesia na hospedagem para crianças de até 4 anos viajando com a família.</p>
+            </div>
+          </div>
+
+          <div class="highlight-box">
+            <div class="highlight-box__icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/></svg>
+            </div>
+            <div>
+              <h4 data-i18n="hlSolarTitle">Energia Solar Sustentável</h4>
+              <p data-i18n="hlSolarDesc">Estrutura moderna equipada com geração própria de energia solar.</p>
+            </div>
+          </div>
+
+          <div class="highlight-box">
+            <div class="highlight-box__icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1"><circle cx="16" cy="4" r="1"/><path d="m18 19 1-7-6 1"/><path d="m5 8 3-3 5.5 3-2.36 3.5"/><path d="M4.24 14.5a5 5 0 0 0 6.88 6"/><path d="M13.76 17.5a5 5 0 0 0-6.88-6"/></svg>
+            </div>
+            <div>
+              <h4 data-i18n="hlAccessTitle">Acomodações Acessíveis</h4>
+              <p data-i18n="hlAccessDesc">Suíte adaptada para pessoas com mobilidade reduzida e fácil circulação.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= INTERACTIVE PHOTO GALLERY ================= -->
+    <section class="section" id="galeria">
+      <div class="container">
+        <div class="filter-bar reveal">
+          <div class="section-head" style="margin-bottom: 0;">
+            <span class="section-eyebrow" data-i18n="galleryEyebrow">Tour Fotográfico Real</span>
+            <h2 class="section-title" data-i18n="galleryTitle">Conheça cada cantinho da Velas do Forte</h2>
+            <p class="section-desc" data-i18n="galleryDesc">Fotos reais das nossas instalações, suítes, café da manhã e área de piscina com jacuzzi.</p>
+          </div>
+
+          <div class="filter-pills" role="group" aria-label="Filtrar galeria">
+            <button type="button" class="filter-pill is-active" data-gal-filter="all" data-i18n="galAll">Todas</button>
+            <button type="button" class="filter-pill" data-gal-filter="leisure" data-i18n="galLeisure">Piscina &amp; Jacuzzi</button>
+            <button type="button" class="filter-pill" data-gal-filter="suites" data-i18n="galSuites">Suítes</button>
+            <button type="button" class="filter-pill" data-gal-filter="breakfast" data-i18n="galBreakfast">Café da Manhã</button>
+            <button type="button" class="filter-pill" data-gal-filter="facade" data-i18n="galFacade">Fachada &amp; Pátio</button>
+          </div>
+        </div>
+
+        <div class="gallery-grid reveal" id="galleryGrid"></div>
+      </div>
+    </section>
+
+    <!-- ================= REVIEWS & REPUTATION ================= -->
+    <section class="section section--sand" id="avaliacoes">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-eyebrow" data-i18n="reviewsEyebrow">Reputação Comprovada</span>
+          <h2 class="section-title" data-i18n="reviewsTitle">Avaliada como Excepcional pelos hóspedes</h2>
+          <p class="section-desc" data-i18n="reviewsDesc">Hospitalidade que vira recomendação: nota 9,1 com base em 348 avaliações verificadas nas principais plataformas de viagem.</p>
+        </div>
+
+        <div class="reviews-layout reveal">
+          <div class="scorecard" id="scorecard">
+            <div class="scorecard__top">
+              <div class="scorecard__number">
+                <strong>9,1</strong>
+                <span data-i18n="scoreOutOf">de 10</span>
+              </div>
+              <div class="scorecard__title">
+                <h3 data-i18n="scoreStatus">Estadia Excepcional</h3>
+                <p data-i18n="scoreBase">Baseado em 348 avaliações verificadas</p>
+              </div>
+            </div>
+
+            <div class="scorecard__bars">
+              <div class="score-row">
+                <div class="score-row__head"><span data-i18n="barComfort">Conforto</span><span>9,4</span></div>
+                <div class="score-row__track"><div class="score-row__fill" data-score="94"></div></div>
+              </div>
+              <div class="score-row">
+                <div class="score-row__head"><span data-i18n="barStaff">Equipe &amp; Atendimento</span><span>9,4</span></div>
+                <div class="score-row__track"><div class="score-row__fill" data-score="94"></div></div>
+              </div>
+              <div class="score-row">
+                <div class="score-row__head"><span data-i18n="barClean">Limpeza</span><span>9,3</span></div>
+                <div class="score-row__track"><div class="score-row__fill" data-score="93"></div></div>
+              </div>
+              <div class="score-row">
+                <div class="score-row__head"><span data-i18n="barFacilities">Instalações</span><span>9,1</span></div>
+                <div class="score-row__track"><div class="score-row__fill" data-score="91"></div></div>
+              </div>
+              <div class="score-row">
+                <div class="score-row__head"><span data-i18n="barLocation">Localização</span><span>9,1</span></div>
+                <div class="score-row__track"><div class="score-row__fill" data-score="91"></div></div>
+              </div>
+            </div>
+
+            <div class="scorecard__audience">
+              <span data-i18n="audienceFamilies">Famílias 45%</span>
+              <span data-i18n="audienceCouples">Casais 34%</span>
+              <span data-i18n="audienceSolo">Solo 17%</span>
+              <span data-i18n="audienceGroups">Grupos 4%</span>
+            </div>
+          </div>
+
+          <div class="testimonials-grid" id="testimonialsGrid"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= LOCATION & MAP ================= -->
+    <section class="section" id="localizacao">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-eyebrow" data-i18n="locEyebrow">Localização Privilegiada</span>
+          <h2 class="section-title" data-i18n="locTitle">No coração do Braga, pertinho de tudo</h2>
+          <p class="section-desc" data-i18n="locDesc">Fique a apenas 10 minutos caminhando da famosa Praia do Forte e ainda mais perto da Praia das Dunas, restaurantes, padarias, farmácias e mercados.</p>
+        </div>
+
+        <div class="location-grid reveal">
+          <div class="map-card">
+            <iframe
+              title="Mapa Pousada Velas do Forte — Cabo Frio, RJ"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              src="https://maps.google.com/maps?q=-22.890946,-42.031222&hl=pt-BR&z=16&output=embed">
+            </iframe>
+            <div class="map-card__bar">
+              <div class="map-card__addr">
+                <strong data-i18n="locAddrLine1">Av. Vereador Antônio Ferreira dos Santos, 375</strong>
+                <span data-i18n="locAddrLine2">Bairro Braga · Cabo Frio – RJ · CEP 28908-200</span>
+              </div>
+              <div class="map-card__links">
+                <a href="https://www.google.com/maps/search/?api=1&query=-22.890946,-42.031222" target="_blank" rel="noopener noreferrer" class="btn btn--primary btn--sm" data-i18n="locOpenMaps">Abrir no Google Maps</a>
+                <a href="https://waze.com/ul?ll=-22.890946,-42.031222&navigate=yes" target="_blank" rel="noopener noreferrer" class="btn btn--outline btn--sm" data-i18n="locOpenWaze">Traçar rota no Waze</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="distances-panel" id="distancesPanel"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= DIRECT WHATSAPP QUOTE BUILDER ================= -->
+    <section class="section section--ocean" id="reservar">
+      <div class="container">
+        <div class="section-head section-head--center reveal">
+          <span class="section-eyebrow" data-i18n="quoteEyebrow">Cotação Direta Instantânea</span>
+          <h2 class="section-title" data-i18n="quoteTitle">Monte sua reserva e envie direto no WhatsApp</h2>
+          <p class="section-desc" data-i18n="quoteDesc">Preencha suas datas e preferências abaixo. Nossa mensagem já sai prontinha para o WhatsApp da recepção com seus benefícios de reserva direta aplicados.</p>
+        </div>
+
+        <div class="quote-layout reveal">
+          <div class="quote-card">
+            <form class="quote-form" id="quoteForm" onsubmit="return false;">
+              <div class="field">
+                <label for="qName" data-i18n="qName">Seu nome</label>
+                <input type="text" id="qName" data-i18n-placeholder="qNamePh" placeholder="Ex.: Maria Silva" autocomplete="name" />
+              </div>
+
+              <div class="field">
+                <label for="qSuite" data-i18n="qSuite">Suíte de preferência</label>
+                <select id="qSuite"></select>
+              </div>
+
+              <div class="field">
+                <label for="qCheckin" data-i18n="qCheckin">Check-in (a partir das 14h)</label>
+                <input type="date" id="qCheckin" />
+              </div>
+
+              <div class="field">
+                <label for="qCheckout" data-i18n="qCheckout">Check-out (até as 12h)</label>
+                <input type="date" id="qCheckout" />
+              </div>
+
+              <div class="form-error" id="quoteError" data-i18n="qErrDates">A data de check-out precisa ser posterior à data de check-in.</div>
+
+              <div class="stepper-grid">
+                <div class="stepper-box">
+                  <span class="stepper-box__label" data-i18n="qAdults">Adultos</span>
+                  <span class="stepper-box__sub" data-i18n="qAdultsSub">A partir de 13 anos</span>
+                  <div class="stepper-controls">
+                    <button type="button" class="stepper-btn" data-step-target="adults" data-step-delta="-1" aria-label="-">−</button>
+                    <span class="stepper-val" id="valAdults">2</span>
+                    <button type="button" class="stepper-btn" data-step-target="adults" data-step-delta="1" aria-label="+">+</button>
+                  </div>
+                </div>
+
+                <div class="stepper-box">
+                  <span class="stepper-box__label" data-i18n="qKidsPaid">Crianças (5–12)</span>
+                  <span class="stepper-box__sub" data-i18n="qKidsPaidSub">Diária sob consulta</span>
+                  <div class="stepper-controls">
+                    <button type="button" class="stepper-btn" data-step-target="kidsPaid" data-step-delta="-1" aria-label="-">−</button>
+                    <span class="stepper-val" id="valKidsPaid">0</span>
+                    <button type="button" class="stepper-btn" data-step-target="kidsPaid" data-step-delta="1" aria-label="+">+</button>
+                  </div>
+                </div>
+
+                <div class="stepper-box">
+                  <span class="stepper-box__label" data-i18n="qKidsFree">Até 4 anos</span>
+                  <span class="stepper-box__sub" data-i18n="qKidsFreeSub">Cortesia (grátis!)</span>
+                  <div class="stepper-controls">
+                    <button type="button" class="stepper-btn" data-step-target="kidsFree" data-step-delta="-1" aria-label="-">−</button>
+                    <span class="stepper-val" id="valKidsFree">0</span>
+                    <button type="button" class="stepper-btn" data-step-target="kidsFree" data-step-delta="1" aria-label="+">+</button>
+                  </div>
+                </div>
+              </div>
+
+              <div class="field field--full">
+                <label class="toggle-row" for="qPet">
+                  <div>
+                    <strong data-i18n="qPetTitle">Levará pet de pequeno porte?</strong>
+                    <span data-i18n="qPetSub">Aceitamos pets de pequeno porte com carinho</span>
+                  </div>
+                  <span class="switch">
+                    <input type="checkbox" id="qPet" />
+                    <span class="switch__slider"></span>
+                  </span>
+                </label>
+              </div>
+
+              <div class="field field--full">
+                <label data-i18n="qPayLabel">Como prefere pagar?</label>
+                <div class="payment-options">
+                  <label class="pay-option is-selected" data-pay="pix">
+                    <input type="radio" name="paymentMethod" value="pix" checked />
+                    <span class="pay-option__tag" data-i18n="qPayPixTag">10% OFF</span>
+                    <strong data-i18n="qPayPixTitle">PIX Direto</strong>
+                    <span data-i18n="qPayPixSub">10% de desconto na reserva direta</span>
+                  </label>
+                  <label class="pay-option" data-pay="card">
+                    <input type="radio" name="paymentMethod" value="card" />
+                    <span class="pay-option__tag pay-option__tag--card" data-i18n="qPayCardTag">Sem juros</span>
+                    <strong data-i18n="qPayCardTitle">Cartão em até 3x</strong>
+                    <span data-i18n="qPayCardSub">Parcelamento facilitado direto</span>
+                  </label>
+                </div>
+              </div>
+
+              <div class="field field--full">
+                <label for="qNotes" data-i18n="qNotes">Pedido especial ou data comemorativa (opcional)</label>
+                <textarea id="qNotes" rows="2" data-i18n-placeholder="qNotesPh" placeholder="Ex.: aniversário de casamento, preferência por varanda, horário de chegada..."></textarea>
+              </div>
+            </form>
+          </div>
+
+          <!-- Live WhatsApp Message Preview -->
+          <aside class="wa-preview">
+            <div class="wa-preview__head">
+              <div class="wa-preview__avatar" aria-hidden="true">
+                <svg viewBox="0 0 100 74" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 10 L58 10 C74 10 84 18 90 23 C84 28 74 36 58 36 L12 36 C9 36 8 33 8 23 C8 13 9 10 12 10 Z" stroke="#092635" stroke-width="5.5"/>
+                  <line x1="25" y1="11" x2="25" y2="35" stroke="#092635" stroke-width="4.8"/>
+                  <line x1="42" y1="11" x2="42" y2="35" stroke="#092635" stroke-width="4.8"/>
+                  <line x1="59" y1="12" x2="59" y2="34" stroke="#092635" stroke-width="4.8"/>
+                  <line x1="10" y1="23" x2="86" y2="23" stroke="#092635" stroke-width="4.2"/>
+                  <path d="M8 50 C18 42, 26 42, 36 50 C46 58, 54 58, 64 50 C74 42, 82 42, 92 50" stroke="#0f6f87" stroke-width="5.5"/>
+                  <path d="M8 63 C18 55, 26 55, 36 63 C46 71, 54 71, 64 63 C74 55, 82 55, 92 63" stroke="#0f6f87" stroke-width="5.5"/>
+                </svg>
+              </div>
+              <div>
+                <strong data-i18n="qPreviewName">Recepção · Pousada Velas do Forte</strong>
+                <span class="wa-preview__status" data-i18n="qPreviewStatus">Atendimento direto no WhatsApp</span>
+              </div>
+            </div>
+
+            <div class="wa-bubble" id="waBubble" aria-live="polite"></div>
+
+            <div class="wa-preview__actions">
+              <a href="#" id="waSendBtn" target="_blank" rel="noopener noreferrer" class="btn btn--whatsapp btn--lg">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.5 0 .16 5.34.16 11.9c0 2.1.55 4.14 1.59 5.95L0 24l6.33-1.66a11.86 11.86 0 0 0 5.73 1.46h.01c6.56 0 11.9-5.34 11.9-11.9 0-3.18-1.24-6.17-3.45-8.42Z"/></svg>
+                <span data-i18n="qBtnSend">Enviar cotação no WhatsApp</span>
+              </a>
+              <button type="button" id="waCopyBtn" class="btn btn--ghost-light" data-i18n="qBtnCopy">Copiar mensagem</button>
+            </div>
+
+            <p class="wa-preview__note" data-i18n="qPreviewNote">
+              Sem compromisso imediato: nossa equipe confirma disponibilidade e envia o valor final com seu benefício.
+            </p>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= POLICIES & FAQ ================= -->
+    <section class="section section--sand" id="duvidas">
+      <div class="container">
+        <div class="section-head section-head--center reveal">
+          <span class="section-eyebrow" data-i18n="faqEyebrow">Informações &amp; Regras Claras</span>
+          <h2 class="section-title" data-i18n="faqTitle">Tudo que você precisa saber antes de chegar</h2>
+          <p class="section-desc" data-i18n="faqDesc">Transparência total para sua estadia em Cabo Frio ser leve do início ao fim.</p>
+        </div>
+
+        <div class="policies-strip reveal">
+          <div class="policy-card">
+            <div class="policy-card__icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+            </div>
+            <h4 data-i18n="polCheckinT">Check-in</h4>
+            <p data-i18n="polCheckinV">A partir das 14h</p>
+          </div>
+          <div class="policy-card">
+            <div class="policy-card__icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><polyline points="16 17 21 12 16 7"/><line x1="21" y1="12" x2="9" y2="12"/></svg>
+            </div>
+            <h4 data-i18n="polCheckoutT">Check-out</h4>
+            <p data-i18n="polCheckoutV">Até as 12h</p>
+          </div>
+          <div class="policy-card">
+            <div class="policy-card__icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M17 8h1a4 4 0 1 1 0 8h-1"/><path d="M3 8h14v9a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4Z"/></svg>
+            </div>
+            <h4 data-i18n="polCafeT">Café da Manhã</h4>
+            <p data-i18n="polCafeV">Grátis · 8h às 10h</p>
+          </div>
+          <div class="policy-card">
+            <div class="policy-card__icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M9 17V7h4a3 3 0 0 1 0 6H9"/></svg>
+            </div>
+            <h4 data-i18n="polParkT">Estacionamento</h4>
+            <p data-i18n="polParkV">4 internas + 3 externas 45°</p>
+          </div>
+          <div class="policy-card">
+            <div class="policy-card__icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="12" cy="8" r="4"/><path d="M5 20a7 7 0 0 1 14 0"/></svg>
+            </div>
+            <h4 data-i18n="polKidsT">Crianças</h4>
+            <p data-i18n="polKidsV">Até 4 anos grátis</p>
+          </div>
+          <div class="policy-card">
+            <div class="policy-card__icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="11" cy="4" r="2"/><circle cx="18" cy="8" r="2"/><circle cx="20" cy="16" r="2"/><path d="M9 10a5 5 0 0 1 5 5v3.5a3.5 3.5 0 0 1-6.84 1.045Q6.52 17.48 4.46 16.84A3.5 3.5 0 0 1 5.5 10Z"/></svg>
+            </div>
+            <h4 data-i18n="polPetT">Pets</h4>
+            <p data-i18n="polPetV">Pequeno porte aceito</p>
+          </div>
+        </div>
+
+        <div class="faq-list reveal" id="faqList"></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#inicio" class="brand">
+            <span class="brand__mark" aria-hidden="true">
+              <svg viewBox="0 0 100 74" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 10 L58 10 C74 10 84 18 90 23 C84 28 74 36 58 36 L12 36 C9 36 8 33 8 23 C8 13 9 10 12 10 Z" stroke="#092635" stroke-width="5.2"/>
+                <line x1="25" y1="11" x2="25" y2="35" stroke="#092635" stroke-width="4.5"/>
+                <line x1="42" y1="11" x2="42" y2="35" stroke="#092635" stroke-width="4.5"/>
+                <line x1="59" y1="12" x2="59" y2="34" stroke="#092635" stroke-width="4.5"/>
+                <line x1="10" y1="23" x2="86" y2="23" stroke="#092635" stroke-width="4"/>
+                <path d="M8 50 C18 42, 26 42, 36 50 C46 58, 54 58, 64 50 C74 42, 82 42, 92 50" stroke="#0f6f87" stroke-width="5.2"/>
+                <path d="M8 63 C18 55, 26 55, 36 63 C46 71, 54 71, 64 63 C74 55, 82 55, 92 63" stroke="#0f6f87" stroke-width="5.2"/>
+              </svg>
+            </span>
+            <span class="brand__text">
+              <span class="brand__eyebrow">Pousada</span>
+              <span class="brand__name">Velas do Forte</span>
+            </span>
+          </a>
+          <p data-i18n="footerDesc">Pousada acolhedora no coração do Braga, em Cabo Frio – RJ. A 10 minutos da Praia do Forte, com piscina, jacuzzi para 7 lugares e café da manhã caseiro.</p>
+          <div class="footer-socials">
+            <a href="https://www.instagram.com/pousadavelasdofortecf" data-social="instagram" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="Instagram">
+              <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+            </a>
+            <a href="https://www.facebook.com/pousadavelasdofortecf" data-social="facebook" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="Facebook">
+              <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4 data-i18n="footerNav">Navegação</h4>
+          <ul>
+            <li><a href="#suites" data-i18n="navSuites">Suítes</a></li>
+            <li><a href="#estrutura" data-i18n="navStructure">Lazer &amp; Café</a></li>
+            <li><a href="#galeria" data-i18n="navGallery">Galeria</a></li>
+            <li><a href="#avaliacoes" data-i18n="navReviews">Avaliações</a></li>
+            <li><a href="#localizacao" data-i18n="navLocation">Localização</a></li>
+            <li><a href="#duvidas" data-i18n="navFaq">Dúvidas</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4 data-i18n="footerContact">Contato &amp; Endereço</h4>
+          <ul>
+            <li>Av. Ver. Antônio Ferreira dos Santos, 375</li>
+            <li>Braga · Cabo Frio – RJ · CEP 28908-200</li>
+            <li><a href="tel:+552220417126">Tel: (22) 2041-7126</a></li>
+            <li><a href="https://www.instagram.com/pousadavelasdofortecf" target="_blank" rel="noopener noreferrer">@pousadavelasdofortecf</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4 data-i18n="footerDirect">Benefícios Diretos</h4>
+          <ul>
+            <li data-i18n="ribbonPix">10% OFF no PIX reservando direto</li>
+            <li data-i18n="ribbonCard">Até 3x sem juros no cartão</li>
+            <li data-i18n="heroTrust1">Café da manhã grátis (8h às 10h)</li>
+            <li data-i18n="heroTrust2">Crianças até 4 anos grátis</li>
+            <li data-i18n="heroTrust3">Pet de pequeno porte bem-vindo</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span data-i18n="footerCopy">© 2026 Pousada Velas do Forte · Cabo Frio, RJ. Todos os direitos reservados.</span>
+        <span data-i18n="footerNote">Reserve direto pelo WhatsApp: 10% OFF no PIX ou até 3x sem juros.</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ================= SUITE DETAIL MODAL ================= -->
+  <div class="modal" id="suiteModal" aria-hidden="true" role="dialog" aria-modal="true">
+    <div class="modal__backdrop" id="suiteModalBackdrop"></div>
+    <div class="modal__dialog">
+      <button type="button" class="modal__close" id="suiteModalClose" aria-label="Fechar">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+      </button>
+      <div class="suite-modal__content">
+        <div class="suite-modal__gallery">
+          <img class="suite-modal__main-img" id="suiteModalMainImg" src="" alt="" />
+          <div class="suite-modal__thumbs" id="suiteModalThumbs"></div>
+        </div>
+        <div class="suite-modal__info">
+          <h3 id="suiteModalTitle"></h3>
+          <p class="suite-card__meta" id="suiteModalMeta"></p>
+          <p class="suite-card__desc" id="suiteModalDesc"></p>
+          <h4 style="font-size:0.84rem;text-transform:uppercase;letter-spacing:0.06em;color:var(--ocean-teal);" data-i18n="modalIncludedTitle">O que esta suíte oferece</h4>
+          <ul class="suite-modal__checklist" id="suiteModalAmenities"></ul>
+          <button type="button" class="btn btn--whatsapp" id="suiteModalReserveBtn" data-i18n="modalReserveBtn" style="margin-top:auto;">Reservar esta Suíte no WhatsApp</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ================= PHOTO GALLERY LIGHTBOX ================= -->
+  <div class="modal" id="lightboxModal" aria-hidden="true" role="dialog" aria-modal="true">
+    <div class="modal__backdrop" id="lightboxBackdrop"></div>
+    <button type="button" class="modal__close" id="lightboxClose" aria-label="Fechar galeria">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+    </button>
+    <div class="lightbox__stage">
+      <div class="lightbox__img-wrap">
+        <button type="button" class="lightbox__nav lightbox__nav--prev" id="lightboxPrev" aria-label="Foto anterior">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><polyline points="15 18 9 12 15 6"/></svg>
+        </button>
+        <img class="lightbox__img" id="lightboxImg" src="" alt="" />
+        <button type="button" class="lightbox__nav lightbox__nav--next" id="lightboxNext" aria-label="Próxima foto">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><polyline points="9 18 15 12 9 6"/></svg>
+        </button>
+      </div>
+      <div class="lightbox__bar">
+        <span id="lightboxCaption"></span>
+        <span id="lightboxCounter"></span>
+      </div>
+    </div>
+  </div>
+
+  <!-- ================= FLOATING WHATSAPP & MOBILE BAR ================= -->
+  <a href="#reservar" id="waFab" target="_blank" rel="noopener noreferrer" class="wa-fab" aria-label="Cotar no WhatsApp">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.5 0 .16 5.34.16 11.9c0 2.1.55 4.14 1.59 5.95L0 24l6.33-1.66a11.86 11.86 0 0 0 5.73 1.46h.01c6.56 0 11.9-5.34 11.9-11.9 0-3.18-1.24-6.17-3.45-8.42Z"/></svg>
+    <span data-i18n="fabText">Cotar no WhatsApp</span>
+  </a>
+
+  <div class="mobile-sticky-cta">
+    <div class="mobile-sticky-cta__info">
+      <strong data-i18n="mobileStickyTitle">Reserva Direta</strong>
+      <span data-i18n="mobileStickySub">10% OFF PIX · 3x s/ juros</span>
+    </div>
+    <a href="#reservar" id="mobileStickyBtn" target="_blank" rel="noopener noreferrer" class="btn btn--whatsapp btn--sm" data-i18n="mobileStickyBtn">WhatsApp</a>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="js/translations.js" defer></script>
+  <script src="js/app.js" defer></script>
+</body>
+</html>
