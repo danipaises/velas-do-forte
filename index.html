@@ -33,6 +33,20 @@
     "alternateName": "Velas do Forte Cabo Frio",
     "description": "Pousada aconchegante no coração do Braga em Cabo Frio, a 10 minutos a pé da Praia do Forte, com piscina, jacuzzi para 7 lugares e café da manhã grátis.",
     "telephone": "+55-22-2041-7126",
+    "contactPoint": [
+      {
+        "@type": "ContactPoint",
+        "telephone": "+55-22-99226-2312",
+        "contactType": "reservations",
+        "availableLanguage": ["Portuguese", "Spanish", "English"]
+      },
+      {
+        "@type": "ContactPoint",
+        "telephone": "+55-22-2041-7126",
+        "contactType": "customer service",
+        "availableLanguage": ["Portuguese", "Spanish"]
+      }
+    ],
     "priceRange": "$$",
     "checkinTime": "14:00",
     "checkoutTime": "12:00",
@@ -119,9 +133,36 @@
 
       <div class="header-actions">
         <div class="lang-switch" role="group" aria-label="Selecionar idioma">
-          <button type="button" class="lang-btn is-active" data-lang="pt" aria-pressed="true">PT</button>
-          <button type="button" class="lang-btn" data-lang="es" aria-pressed="false">ES</button>
-          <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
+          <button type="button" class="lang-btn is-active" data-lang="pt" aria-pressed="true" title="Português (Brasil)">
+            <svg class="lang-flag" viewBox="0 0 24 16" aria-hidden="true">
+              <rect width="24" height="16" rx="2.5" fill="#009B3A"/>
+              <polygon points="12,2 21.5,8 12,14 2.5,8" fill="#FFDF00"/>
+              <circle cx="12" cy="8" r="3.6" fill="#002776"/>
+              <path d="M8.8 7.6c2.2-.8 4.4-.6 6.4.6" fill="none" stroke="#FFFFFF" stroke-width="0.9" stroke-linecap="round"/>
+            </svg>
+            <span>PT</span>
+          </button>
+          <button type="button" class="lang-btn" data-lang="es" aria-pressed="false" title="Español">
+            <svg class="lang-flag" viewBox="0 0 24 16" aria-hidden="true">
+              <rect width="24" height="16" rx="2.5" fill="#AA151B"/>
+              <rect y="4" width="24" height="8" fill="#F1BF00"/>
+              <rect x="6" y="5.7" width="3" height="4.4" rx="0.8" fill="#AA151B"/>
+            </svg>
+            <span>ES</span>
+          </button>
+          <button type="button" class="lang-btn" data-lang="en" aria-pressed="false" title="English">
+            <svg class="lang-flag" viewBox="0 0 24 16" aria-hidden="true">
+              <rect width="24" height="16" rx="2.5" fill="#FFFFFF"/>
+              <path d="M0 0h24v2.3H0zm0 4.5h24v2.3H0zm0 4.6h24v2.3H0zm0 4.6h24V16H0z" fill="#B22234"/>
+              <rect width="10.5" height="9" rx="1.5" fill="#3C3B6E"/>
+              <g fill="#FFFFFF">
+                <circle cx="2.5" cy="2.3" r="0.7"/><circle cx="5.2" cy="2.3" r="0.7"/><circle cx="8" cy="2.3" r="0.7"/>
+                <circle cx="3.8" cy="4.5" r="0.7"/><circle cx="6.6" cy="4.5" r="0.7"/>
+                <circle cx="2.5" cy="6.7" r="0.7"/><circle cx="5.2" cy="6.7" r="0.7"/><circle cx="8" cy="6.7" r="0.7"/>
+              </g>
+            </svg>
+            <span>EN</span>
+          </button>
         </div>
 
         <a href="#reservar" class="btn btn--whatsapp btn--sm btn--header-cta">
@@ -156,6 +197,7 @@
       </nav>
       <div class="mobile-drawer__footer">
         <a href="#reservar" class="btn btn--whatsapp" data-i18n="heroCtaPrimary">Cotar direto no WhatsApp</a>
+        <a href="https://wa.me/5522992262312" target="_blank" rel="noopener noreferrer" class="btn btn--outline btn--sm">WhatsApp: (22) 99226-2312</a>
         <a href="tel:+552220417126" class="btn btn--outline btn--sm">Tel: (22) 2041-7126</a>
       </div>
     </aside>
@@ -868,6 +910,7 @@
           <ul>
             <li>Av. Ver. Antônio Ferreira dos Santos, 375</li>
             <li>Braga · Cabo Frio – RJ · CEP 28908-200</li>
+            <li><a href="https://wa.me/5522992262312" target="_blank" rel="noopener noreferrer">WhatsApp: (22) 99226-2312</a></li>
             <li><a href="tel:+552220417126">Tel: (22) 2041-7126</a></li>
             <li><a href="https://www.instagram.com/pousadavelasdofortecf" target="_blank" rel="noopener noreferrer">@pousadavelasdofortecf</a></li>
           </ul>

@@ -4,8 +4,9 @@
    ========================================================================== */
 
 const SITE_CONFIG = {
-  // Troque abaixo pelo número oficial de WhatsApp Business da pousada (somente dígitos com DDI 55 + DDD 22)
-  whatsappNumber: '552220417126',
+  // Números oficiais da Pousada Velas do Forte (WhatsApp de reservas + Telefone fixo)
+  whatsappNumber: '5522992262312',
+  whatsappDisplay: '(22) 99226-2312',
   phoneDisplay: '(22) 2041-7126',
   facebookUrl: 'https://www.facebook.com/pousadavelasdofortecf',
   instagramUrl: 'https://www.instagram.com/pousadavelasdofortecf',
