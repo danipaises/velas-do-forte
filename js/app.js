@@ -4,10 +4,9 @@
    ========================================================================== */
 
 const SITE_CONFIG = {
-  // Números oficiais da Pousada Velas do Forte (WhatsApp de reservas + Telefone fixo)
+  // WhatsApp oficial de reservas da Pousada Velas do Forte
   whatsappNumber: '5522992262312',
   whatsappDisplay: '(22) 99226-2312',
-  phoneDisplay: '(22) 2041-7126',
   facebookUrl: 'https://www.facebook.com/pousadavelasdofortecf',
   instagramUrl: 'https://www.instagram.com/pousadavelasdofortecf',
   address: 'Av. Vereador Antônio Ferreira dos Santos, 375 - Braga, Cabo Frio - RJ, 28908-200',
