@@ -83,6 +83,8 @@ window.VELAS_TRANSLATIONS = {
     filterFamily: 'Famílias (até 5)',
     filterAccessible: 'Acessível (PCD)',
     filterDeluxe: 'Deluxe',
+    suiteUnitSingular: 'suíte',
+    suiteUnitPlural: 'suítes',
     suitePhotoPending: 'Foto da suíte ainda não disponível',
     suiteBtnDetails: 'Ver fotos',
     suiteBtnQuote: 'Cotar no WhatsApp',
@@ -223,6 +225,7 @@ window.VELAS_TRANSLATIONS = {
     suites: [
       {
         id: 'duplo-varanda',
+        units: 1,
         category: 'couples',
         tag: 'Ideal para casais',
         highlight: true,
@@ -236,6 +239,7 @@ window.VELAS_TRANSLATIONS = {
       },
       {
         id: 'queen-acessivel',
+        units: 1,
         category: 'accessible',
         tag: 'Acessibilidade PCD',
         highlight: false,
@@ -249,6 +253,7 @@ window.VELAS_TRANSLATIONS = {
       },
       {
         id: 'suite-familiar',
+        units: 7,
         category: 'family',
         tag: 'Custo-benefício',
         highlight: false,
@@ -262,6 +267,7 @@ window.VELAS_TRANSLATIONS = {
       },
       {
         id: 'familiar-deluxe',
+        units: 1,
         category: 'deluxe',
         tag: 'Hidromassagem',
         highlight: true,
@@ -454,6 +460,8 @@ window.VELAS_TRANSLATIONS = {
     filterFamily: 'Familias (hasta 5)',
     filterAccessible: 'Accesible (PMR)',
     filterDeluxe: 'Deluxe',
+    suiteUnitSingular: 'suite',
+    suiteUnitPlural: 'suites',
     suitePhotoPending: 'Foto de la suite aún no disponible',
     suiteBtnDetails: 'Ver fotos',
     suiteBtnQuote: 'Cotizar WhatsApp',
@@ -594,6 +602,7 @@ window.VELAS_TRANSLATIONS = {
     suites: [
       {
         id: 'duplo-varanda',
+        units: 1,
         category: 'couples',
         tag: 'Ideal parejas',
         highlight: true,
@@ -607,6 +616,7 @@ window.VELAS_TRANSLATIONS = {
       },
       {
         id: 'queen-acessivel',
+        units: 1,
         category: 'accessible',
         tag: 'Accesible PMR',
         highlight: false,
@@ -620,6 +630,7 @@ window.VELAS_TRANSLATIONS = {
       },
       {
         id: 'suite-familiar',
+        units: 7,
         category: 'family',
         tag: 'Excelente valor',
         highlight: false,
@@ -633,6 +644,7 @@ window.VELAS_TRANSLATIONS = {
       },
       {
         id: 'familiar-deluxe',
+        units: 1,
         category: 'deluxe',
         tag: 'Hidromasaje',
         highlight: true,
@@ -825,6 +837,8 @@ window.VELAS_TRANSLATIONS = {
     filterFamily: 'Families (up to 5)',
     filterAccessible: 'Accessible',
     filterDeluxe: 'Deluxe',
+    suiteUnitSingular: 'suite',
+    suiteUnitPlural: 'suites',
     suitePhotoPending: 'Suite photo not yet available',
     suiteBtnDetails: 'View photos',
     suiteBtnQuote: 'WhatsApp Quote',
@@ -965,6 +979,7 @@ window.VELAS_TRANSLATIONS = {
     suites: [
       {
         id: 'duplo-varanda',
+        units: 1,
         category: 'couples',
         tag: 'Couples favorite',
         highlight: true,
@@ -978,6 +993,7 @@ window.VELAS_TRANSLATIONS = {
       },
       {
         id: 'queen-acessivel',
+        units: 1,
         category: 'accessible',
         tag: 'Accessible',
         highlight: false,
@@ -991,6 +1007,7 @@ window.VELAS_TRANSLATIONS = {
       },
       {
         id: 'suite-familiar',
+        units: 7,
         category: 'family',
         tag: 'Great value',
         highlight: false,
@@ -1004,6 +1021,7 @@ window.VELAS_TRANSLATIONS = {
       },
       {
         id: 'familiar-deluxe',
+        units: 1,
         category: 'deluxe',
         tag: 'Whirlpool bathtub',
         highlight: true,

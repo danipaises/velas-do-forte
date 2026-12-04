@@ -140,6 +140,7 @@ const SITE_CONFIG = {
                 </span>` : ''}
               </div>` : ''}
               <h3 class="suite-card__title">${suite.name}</h3>
+              <p class="suite-card__inventory">${suite.units} ${suite.units === 1 ? dict.suiteUnitSingular : dict.suiteUnitPlural}</p>
               <p class="suite-card__desc">${suite.desc}</p>
               <div class="suite-card__amenities">
                 ${suite.amenities.map((a) => `<span class="amenity-chip">${a}</span>`).join('')}

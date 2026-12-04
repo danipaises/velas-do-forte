@@ -2795,3 +2795,11 @@ ul {
   object-fit: contain;
   background: #071e2a;
 }
+
+/* Number of units in the category, independent of guest capacity. */
+.suite-card__inventory {
+  margin: .15rem 0 .45rem;
+  color: var(--ocean-teal);
+  font-size: .83rem;
+  font-weight: 700;
+}
