@@ -232,7 +232,7 @@ window.VELAS_TRANSLATIONS = {
         beds: '1 Cama King ou Queen',
         desc: 'Clima intimista e luminoso para curtir Cabo Frio a dois. Piso amadeirado aconchegante, enxoval macio, climatização e unidades com charmosa varanda (consulte disponibilidade).',
         amenities: ['Casal (2 pessoas)', 'Ar-condicionado', 'Opções c/ varanda', 'TV tela plana', 'Frigobar', 'Wi-Fi grátis'],
-        photos: ['assets/img/suite-casal-varanda.jpg', 'assets/img/varanda-detalhe.jpg', 'assets/img/suite-tv-varanda.jpg', 'assets/img/banheiro-azul.jpg']
+        photos: ['assets/img/suites/casal-01.webp', 'assets/img/suites/casal-02.webp', 'assets/img/suites/casal-03.webp', 'assets/img/suites/casal-04.webp', 'assets/img/suites/casal-05.webp']
       },
       {
         id: 'queen-acessivel',
@@ -258,7 +258,7 @@ window.VELAS_TRANSLATIONS = {
         beds: '1 Cama King/Queen + Beliche',
         desc: 'Praticidade e conforto para viajar em família perto da Praia do Forte. Ambiente funcional, muito bem iluminado e limpo, com tudo o que vocês precisam após o dia de sol.',
         amenities: ['Até 5 pessoas', 'Ar-condicionado', 'Frigobar', 'TV tela plana', 'Banheiro privativo', 'Café incluso'],
-        photos: ['assets/img/suite-familiar.jpg', 'assets/img/suite-interior.jpg', 'assets/img/suite-familiar-deluxe.jpg']
+        photos: ['assets/img/suites/familia-01.webp', 'assets/img/suites/familia-02.webp', 'assets/img/suites/familia-03.webp', 'assets/img/suites/familia-04.webp', 'assets/img/suites/familia-05.webp', 'assets/img/suites/familia-06.webp', 'assets/img/suites/familia-07.webp']
       },
       {
         id: 'familiar-deluxe',
@@ -266,9 +266,10 @@ window.VELAS_TRANSLATIONS = {
         tag: 'Hidromassagem',
         highlight: true,
         name: 'Suíte Deluxe 205 com Banheira de Hidromassagem',
-        desc: 'Suíte com banheira de hidromassagem privativa. Consulte a recepção para saber disponibilidade e capacidade.',
+        capacity: 'Até 5 hóspedes',
+        desc: 'Suíte para até 5 hóspedes com banheira de hidromassagem privativa. Consulte a recepção para saber disponibilidade.',
         amenities: ['Hidromassagem'],
-        photos: []
+        photos: ['assets/img/suites/deluxe-205-08.webp', 'assets/img/suites/deluxe-205-01.webp', 'assets/img/suites/deluxe-205-06.webp', 'assets/img/suites/deluxe-205-02.webp', 'assets/img/suites/deluxe-205-03.webp', 'assets/img/suites/deluxe-205-04.webp', 'assets/img/suites/deluxe-205-05.webp', 'assets/img/suites/deluxe-205-07.webp', 'assets/img/suites/deluxe-205-09.webp', 'assets/img/suites/deluxe-205-10.webp', 'assets/img/suites/deluxe-205-11.webp']
       }
     ],
 
@@ -276,18 +277,18 @@ window.VELAS_TRANSLATIONS = {
       { src: 'assets/img/piscina-jacuzzi.jpg', cat: 'leisure', label: 'Piscina ao ar livre & área da Jacuzzi', span: 'wide' },
       { src: 'assets/img/fachada-principal.jpg', cat: 'facade', label: 'Fachada oficial · Braga, nº 375', span: 'tall' },
       { src: 'assets/img/cafe-buffet.jpg', cat: 'breakfast', label: 'Buffet de Café da Manhã (8h às 10h)', span: '' },
-      { src: 'assets/img/suite-casal-varanda.jpg', cat: 'suites', label: 'Quarto Casal com acesso à varanda', span: '' },
+      { src: 'assets/img/suites/casal-01.webp', cat: 'suites', label: 'Suíte de Casal', span: '' },
       { src: 'assets/img/jacuzzi-deck.jpg', cat: 'leisure', label: 'Jacuzzi 7 lugares em deck de madeira', span: '' },
-      { src: 'assets/img/suite-familiar-deluxe.jpg', cat: 'suites', label: 'Suíte da pousada', span: 'wide' },
+      { src: 'assets/img/suites/deluxe-205-08.webp', cat: 'suites', label: 'Suíte Deluxe 205', span: 'wide' },
       { src: 'assets/img/cafe-bolos.jpg', cat: 'breakfast', label: 'Bolos caseiros fresquinhos toda manhã', span: '' },
       { src: 'assets/img/vista-aerea.jpg', cat: 'facade', label: 'Vista aérea: energia solar e vagas frontais', span: '' },
       { src: 'assets/img/salao-cafe.jpg', cat: 'breakfast', label: 'Salão do café da manhã', span: 'wide' },
       { src: 'assets/img/patio-jardim.jpg', cat: 'facade', label: 'Pátio ensolarado para descanso', span: '' },
-      { src: 'assets/img/suite-familiar.jpg', cat: 'suites', label: 'Suíte Familiar com beliche de madeira', span: '' },
+      { src: 'assets/img/suites/familia-01.webp', cat: 'suites', label: 'Suíte Família', span: '' },
       { src: 'assets/img/suite-acessivel.jpg', cat: 'suites', label: 'Área de estar com sofá-cama e ar', span: '' },
       { src: 'assets/img/cafe-mesa.jpg', cat: 'breakfast', label: 'Pão de queijo, frutas e suco natural', span: '' },
-      { src: 'assets/img/varanda-detalhe.jpg', cat: 'suites', label: 'Varanda privativa com mesinha bistrô', span: '' },
-      { src: 'assets/img/banheiro-azul.jpg', cat: 'suites', label: 'Detalhes charmosos em tons do mar', span: '' }
+      { src: 'assets/img/suites/deluxe-205-01.webp', cat: 'suites', label: 'Banheira de hidromassagem da Deluxe 205', span: '' },
+      { src: 'assets/img/suites/casal-03.webp', cat: 'suites', label: 'Banheiro da Suíte de Casal', span: '' }
     ],
 
     reviews: [
@@ -602,7 +603,7 @@ window.VELAS_TRANSLATIONS = {
         beds: '1 Cama King o Queen',
         desc: 'Ambiente cálido y luminoso para disfrutar Cabo Frio en pareja. Pisos de madera, ropa de cama confortable y unidades con encantador balcón (según disponibilidad).',
         amenities: ['Pareja (2 personas)', 'Aire acondicionado', 'Opciones con balcón', 'TV pantalla plana', 'Frigobar', 'Wi-Fi gratis'],
-        photos: ['assets/img/suite-casal-varanda.jpg', 'assets/img/varanda-detalhe.jpg', 'assets/img/suite-tv-varanda.jpg', 'assets/img/banheiro-azul.jpg']
+        photos: ['assets/img/suites/casal-01.webp', 'assets/img/suites/casal-02.webp', 'assets/img/suites/casal-03.webp', 'assets/img/suites/casal-04.webp', 'assets/img/suites/casal-05.webp']
       },
       {
         id: 'queen-acessivel',
@@ -628,7 +629,7 @@ window.VELAS_TRANSLATIONS = {
         beds: '1 Cama King/Queen + Cucheta',
         desc: 'Practicidad y confort para viajar en familia cerca de Praia do Forte. Ambiente funcional, muy luminoso y limpio para descansar después de la playa.',
         amenities: ['Hasta 5 personas', 'Aire acondicionado', 'Frigobar', 'TV pantalla plana', 'Baño privado', 'Desayuno incluido'],
-        photos: ['assets/img/suite-familiar.jpg', 'assets/img/suite-interior.jpg', 'assets/img/suite-familiar-deluxe.jpg']
+        photos: ['assets/img/suites/familia-01.webp', 'assets/img/suites/familia-02.webp', 'assets/img/suites/familia-03.webp', 'assets/img/suites/familia-04.webp', 'assets/img/suites/familia-05.webp', 'assets/img/suites/familia-06.webp', 'assets/img/suites/familia-07.webp']
       },
       {
         id: 'familiar-deluxe',
@@ -636,9 +637,10 @@ window.VELAS_TRANSLATIONS = {
         tag: 'Hidromasaje',
         highlight: true,
         name: 'Suite Deluxe 205 con Bañera de Hidromasaje',
-        desc: 'Suite con bañera privada de hidromasaje. Consultá con recepción por disponibilidad y capacidad.',
+        capacity: 'Hasta 5 huéspedes',
+        desc: 'Suite para hasta 5 huéspedes con bañera privada de hidromasaje. Consultá con recepción por disponibilidad.',
         amenities: ['Hidromasaje'],
-        photos: []
+        photos: ['assets/img/suites/deluxe-205-08.webp', 'assets/img/suites/deluxe-205-01.webp', 'assets/img/suites/deluxe-205-06.webp', 'assets/img/suites/deluxe-205-02.webp', 'assets/img/suites/deluxe-205-03.webp', 'assets/img/suites/deluxe-205-04.webp', 'assets/img/suites/deluxe-205-05.webp', 'assets/img/suites/deluxe-205-07.webp', 'assets/img/suites/deluxe-205-09.webp', 'assets/img/suites/deluxe-205-10.webp', 'assets/img/suites/deluxe-205-11.webp']
       }
     ],
 
@@ -646,18 +648,18 @@ window.VELAS_TRANSLATIONS = {
       { src: 'assets/img/piscina-jacuzzi.jpg', cat: 'leisure', label: 'Piscina al aire libre & zona de Jacuzzi', span: 'wide' },
       { src: 'assets/img/fachada-principal.jpg', cat: 'facade', label: 'Fachada oficial · Braga, nº 375', span: 'tall' },
       { src: 'assets/img/cafe-buffet.jpg', cat: 'breakfast', label: 'Buffet de Desayuno (8h a 10h)', span: '' },
-      { src: 'assets/img/suite-casal-varanda.jpg', cat: 'suites', label: 'Habitación Pareja con balcón', span: '' },
+      { src: 'assets/img/suites/casal-01.webp', cat: 'suites', label: 'Suite para Parejas', span: '' },
       { src: 'assets/img/jacuzzi-deck.jpg', cat: 'leisure', label: 'Jacuzzi 7 plazas en deck de madera', span: '' },
-      { src: 'assets/img/suite-familiar-deluxe.jpg', cat: 'suites', label: 'Suite de la posada', span: 'wide' },
+      { src: 'assets/img/suites/deluxe-205-08.webp', cat: 'suites', label: 'Suite Deluxe 205', span: 'wide' },
       { src: 'assets/img/cafe-bolos.jpg', cat: 'breakfast', label: 'Tortas caseras recién hechas cada mañana', span: '' },
       { src: 'assets/img/vista-aerea.jpg', cat: 'facade', label: 'Vista aérea: energía solar y estacionamiento', span: '' },
       { src: 'assets/img/salao-cafe.jpg', cat: 'breakfast', label: 'Salón de desayuno', span: 'wide' },
       { src: 'assets/img/patio-jardim.jpg', cat: 'facade', label: 'Patio soleado de descanso', span: '' },
-      { src: 'assets/img/suite-familiar.jpg', cat: 'suites', label: 'Suite Familiar con cucheta de madera', span: '' },
+      { src: 'assets/img/suites/familia-01.webp', cat: 'suites', label: 'Suite Familiar', span: '' },
       { src: 'assets/img/suite-acessivel.jpg', cat: 'suites', label: 'Espacio con sofá cama y aire', span: '' },
       { src: 'assets/img/cafe-mesa.jpg', cat: 'breakfast', label: 'Pão de queijo, frutas y jugo natural', span: '' },
-      { src: 'assets/img/varanda-detalhe.jpg', cat: 'suites', label: 'Balcón privado con mesa bistró', span: '' },
-      { src: 'assets/img/banheiro-azul.jpg', cat: 'suites', label: 'Detalles costeros en tonos del mar', span: '' }
+      { src: 'assets/img/suites/deluxe-205-01.webp', cat: 'suites', label: 'Bañera de hidromasaje de la Deluxe 205', span: '' },
+      { src: 'assets/img/suites/casal-03.webp', cat: 'suites', label: 'Baño de la Suite para Parejas', span: '' }
     ],
 
     reviews: [
@@ -972,7 +974,7 @@ window.VELAS_TRANSLATIONS = {
         beds: '1 King or Queen Bed',
         desc: 'Bright, cozy ambiance crafted for couples enjoying Cabo Frio. Warm timber floors, crisp linens, AC, and units with a charming bistro balcony (subject to availability).',
         amenities: ['Couple (2 guests)', 'Air conditioning', 'Balcony options', 'Flat-screen TV', 'Minibar', 'Free Wi-Fi'],
-        photos: ['assets/img/suite-casal-varanda.jpg', 'assets/img/varanda-detalhe.jpg', 'assets/img/suite-tv-varanda.jpg', 'assets/img/banheiro-azul.jpg']
+        photos: ['assets/img/suites/casal-01.webp', 'assets/img/suites/casal-02.webp', 'assets/img/suites/casal-03.webp', 'assets/img/suites/casal-04.webp', 'assets/img/suites/casal-05.webp']
       },
       {
         id: 'queen-acessivel',
@@ -998,7 +1000,7 @@ window.VELAS_TRANSLATIONS = {
         beds: '1 King/Queen Bed + Bunk Bed',
         desc: 'Smart, practical comfort for families staying steps from Praia do Forte. Sunlit, spotless, and equipped with everything you need after beach days.',
         amenities: ['Up to 5 guests', 'Air conditioning', 'Minibar', 'Flat-screen TV', 'Private bath', 'Breakfast included'],
-        photos: ['assets/img/suite-familiar.jpg', 'assets/img/suite-interior.jpg', 'assets/img/suite-familiar-deluxe.jpg']
+        photos: ['assets/img/suites/familia-01.webp', 'assets/img/suites/familia-02.webp', 'assets/img/suites/familia-03.webp', 'assets/img/suites/familia-04.webp', 'assets/img/suites/familia-05.webp', 'assets/img/suites/familia-06.webp', 'assets/img/suites/familia-07.webp']
       },
       {
         id: 'familiar-deluxe',
@@ -1006,9 +1008,10 @@ window.VELAS_TRANSLATIONS = {
         tag: 'Whirlpool bathtub',
         highlight: true,
         name: 'Deluxe Suite 205 with Whirlpool Bathtub',
-        desc: 'Suite with a private whirlpool bathtub. Contact the front desk for availability and occupancy.',
+        capacity: 'Up to 5 guests',
+        desc: 'Suite for up to 5 guests with a private whirlpool bathtub. Contact the front desk for availability.',
         amenities: ['Whirlpool bathtub'],
-        photos: []
+        photos: ['assets/img/suites/deluxe-205-08.webp', 'assets/img/suites/deluxe-205-01.webp', 'assets/img/suites/deluxe-205-06.webp', 'assets/img/suites/deluxe-205-02.webp', 'assets/img/suites/deluxe-205-03.webp', 'assets/img/suites/deluxe-205-04.webp', 'assets/img/suites/deluxe-205-05.webp', 'assets/img/suites/deluxe-205-07.webp', 'assets/img/suites/deluxe-205-09.webp', 'assets/img/suites/deluxe-205-10.webp', 'assets/img/suites/deluxe-205-11.webp']
       }
     ],
 
@@ -1016,18 +1019,18 @@ window.VELAS_TRANSLATIONS = {
       { src: 'assets/img/piscina-jacuzzi.jpg', cat: 'leisure', label: 'Outdoor Pool & Jacuzzi Deck', span: 'wide' },
       { src: 'assets/img/fachada-principal.jpg', cat: 'facade', label: 'Main Facade · Braga, #375', span: 'tall' },
       { src: 'assets/img/cafe-buffet.jpg', cat: 'breakfast', label: 'Complimentary Breakfast Buffet (8–10 AM)', span: '' },
-      { src: 'assets/img/suite-casal-varanda.jpg', cat: 'suites', label: 'Couple Room with Balcony', span: '' },
+      { src: 'assets/img/suites/casal-01.webp', cat: 'suites', label: 'Couples Suite', span: '' },
       { src: 'assets/img/jacuzzi-deck.jpg', cat: 'leisure', label: '7-Seat Jacuzzi on Covered Timber Deck', span: '' },
-      { src: 'assets/img/suite-familiar-deluxe.jpg', cat: 'suites', label: 'Guesthouse suite', span: 'wide' },
+      { src: 'assets/img/suites/deluxe-205-08.webp', cat: 'suites', label: 'Deluxe Suite 205', span: 'wide' },
       { src: 'assets/img/cafe-bolos.jpg', cat: 'breakfast', label: 'Freshly Baked Homemade Cakes', span: '' },
       { src: 'assets/img/vista-aerea.jpg', cat: 'facade', label: 'Aerial View: Solar Panels & Front Parking', span: '' },
       { src: 'assets/img/salao-cafe.jpg', cat: 'breakfast', label: 'Bright Breakfast Lounge', span: 'wide' },
       { src: 'assets/img/patio-jardim.jpg', cat: 'facade', label: 'Sunlit Courtyard Lounge', span: '' },
-      { src: 'assets/img/suite-familiar.jpg', cat: 'suites', label: 'Family Suite with Wooden Bunk', span: '' },
+      { src: 'assets/img/suites/familia-01.webp', cat: 'suites', label: 'Family Suite', span: '' },
       { src: 'assets/img/suite-acessivel.jpg', cat: 'suites', label: 'Suite Lounge Area & Sofa Bed', span: '' },
       { src: 'assets/img/cafe-mesa.jpg', cat: 'breakfast', label: 'Cheese Bread, Tropical Fruit & Juice', span: '' },
-      { src: 'assets/img/varanda-detalhe.jpg', cat: 'suites', label: 'Private Bistro Balcony', span: '' },
-      { src: 'assets/img/banheiro-azul.jpg', cat: 'suites', label: 'Coastal Sea-Tone Bath Details', span: '' }
+      { src: 'assets/img/suites/deluxe-205-01.webp', cat: 'suites', label: 'Deluxe Suite 205 whirlpool bathtub', span: '' },
+      { src: 'assets/img/suites/casal-03.webp', cat: 'suites', label: 'Couples Suite bathroom', span: '' }
     ],
 
     reviews: [

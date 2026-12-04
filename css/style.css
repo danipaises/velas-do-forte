@@ -2789,3 +2789,9 @@ ul {
 .suite-modal__content--no-photos { grid-template-columns: minmax(0, 1fr); }
 .suite-modal__content--no-photos .suite-modal__gallery,
 .suite-modal__content--no-photos #suiteModalMeta { display: none; }
+
+/* Room galleries include portrait photos; show the entire image in the modal. */
+.suite-modal__main-img {
+  object-fit: contain;
+  background: #071e2a;
+}
