@@ -249,7 +249,7 @@ window.VELAS_TRANSLATIONS = {
         beds: '1 Cama King/Queen + Sofá-cama / apoio',
         desc: 'Acomodação adaptada para pessoas com mobilidade reduzida, com circulação facilitada, barras de apoio no banheiro e todo o aconchego padrão da Pousada Velas do Forte.',
         amenities: ['Acesso PCD', 'Barras de apoio', 'Até 5 pessoas', 'Ar-condicionado', 'Frigobar', 'Wi-Fi grátis'],
-        photos: ['assets/img/suite-acessivel.jpg', 'assets/img/suite-interior.jpg', 'assets/img/suite-tv-varanda.jpg']
+        photos: ['assets/img/suites/acessivel-104-02.webp', 'assets/img/suites/acessivel-104-05.webp', 'assets/img/suites/acessivel-104-01.webp', 'assets/img/suites/acessivel-104-03.webp', 'assets/img/suites/acessivel-104-04.webp', 'assets/img/suites/acessivel-104-06.webp', 'assets/img/suites/acessivel-104-07.webp']
       },
       {
         id: 'suite-familiar',
@@ -291,7 +291,7 @@ window.VELAS_TRANSLATIONS = {
       { src: 'assets/img/salao-cafe.jpg', cat: 'breakfast', label: 'Salão do café da manhã', span: 'wide' },
       { src: 'assets/img/patio-jardim.jpg', cat: 'facade', label: 'Pátio ensolarado para descanso', span: '' },
       { src: 'assets/img/suites/familia-01.webp', cat: 'suites', label: 'Suíte Família', span: '' },
-      { src: 'assets/img/suite-acessivel.jpg', cat: 'suites', label: 'Área de estar com sofá-cama e ar', span: '' },
+      { src: 'assets/img/suites/acessivel-104-02.webp', cat: 'suites', label: 'Suíte de Acessibilidade 104', span: '' },
       { src: 'assets/img/cafe-mesa.jpg', cat: 'breakfast', label: 'Pão de queijo, frutas e suco natural', span: '' },
       { src: 'assets/img/suites/deluxe-205-01.webp', cat: 'suites', label: 'Banheira de hidromassagem da Deluxe 205', span: '' },
       { src: 'assets/img/suites/casal-03.webp', cat: 'suites', label: 'Banheiro da Suíte de Casal', span: '' }
@@ -626,7 +626,7 @@ window.VELAS_TRANSLATIONS = {
         beds: '1 Cama King/Queen + Sofá cama',
         desc: 'Habitación adaptada para personas con movilidad reducida, con fácil circulación, barras de apoyo en el baño y todo el confort de Pousada Velas do Forte.',
         amenities: ['Acceso PMR', 'Barras de apoyo', 'Hasta 5 personas', 'Aire acondicionado', 'Frigobar', 'Wi-Fi gratis'],
-        photos: ['assets/img/suite-acessivel.jpg', 'assets/img/suite-interior.jpg', 'assets/img/suite-tv-varanda.jpg']
+        photos: ['assets/img/suites/acessivel-104-02.webp', 'assets/img/suites/acessivel-104-05.webp', 'assets/img/suites/acessivel-104-01.webp', 'assets/img/suites/acessivel-104-03.webp', 'assets/img/suites/acessivel-104-04.webp', 'assets/img/suites/acessivel-104-06.webp', 'assets/img/suites/acessivel-104-07.webp']
       },
       {
         id: 'suite-familiar',
@@ -668,7 +668,7 @@ window.VELAS_TRANSLATIONS = {
       { src: 'assets/img/salao-cafe.jpg', cat: 'breakfast', label: 'Salón de desayuno', span: 'wide' },
       { src: 'assets/img/patio-jardim.jpg', cat: 'facade', label: 'Patio soleado de descanso', span: '' },
       { src: 'assets/img/suites/familia-01.webp', cat: 'suites', label: 'Suite Familiar', span: '' },
-      { src: 'assets/img/suite-acessivel.jpg', cat: 'suites', label: 'Espacio con sofá cama y aire', span: '' },
+      { src: 'assets/img/suites/acessivel-104-02.webp', cat: 'suites', label: 'Suite Accesible 104', span: '' },
       { src: 'assets/img/cafe-mesa.jpg', cat: 'breakfast', label: 'Pão de queijo, frutas y jugo natural', span: '' },
       { src: 'assets/img/suites/deluxe-205-01.webp', cat: 'suites', label: 'Bañera de hidromasaje de la Deluxe 205', span: '' },
       { src: 'assets/img/suites/casal-03.webp', cat: 'suites', label: 'Baño de la Suite para Parejas', span: '' }
@@ -1003,7 +1003,7 @@ window.VELAS_TRANSLATIONS = {
         beds: '1 King/Queen Bed + Sofa Bed',
         desc: 'Thoughtfully adapted for guests with reduced mobility, featuring easy circulation, bathroom grab bars, and full Velas do Forte comfort.',
         amenities: ['Wheelchair access', 'Grab bars', 'Up to 5 guests', 'Air conditioning', 'Minibar', 'Free Wi-Fi'],
-        photos: ['assets/img/suite-acessivel.jpg', 'assets/img/suite-interior.jpg', 'assets/img/suite-tv-varanda.jpg']
+        photos: ['assets/img/suites/acessivel-104-02.webp', 'assets/img/suites/acessivel-104-05.webp', 'assets/img/suites/acessivel-104-01.webp', 'assets/img/suites/acessivel-104-03.webp', 'assets/img/suites/acessivel-104-04.webp', 'assets/img/suites/acessivel-104-06.webp', 'assets/img/suites/acessivel-104-07.webp']
       },
       {
         id: 'suite-familiar',
@@ -1045,7 +1045,7 @@ window.VELAS_TRANSLATIONS = {
       { src: 'assets/img/salao-cafe.jpg', cat: 'breakfast', label: 'Bright Breakfast Lounge', span: 'wide' },
       { src: 'assets/img/patio-jardim.jpg', cat: 'facade', label: 'Sunlit Courtyard Lounge', span: '' },
       { src: 'assets/img/suites/familia-01.webp', cat: 'suites', label: 'Family Suite', span: '' },
-      { src: 'assets/img/suite-acessivel.jpg', cat: 'suites', label: 'Suite Lounge Area & Sofa Bed', span: '' },
+      { src: 'assets/img/suites/acessivel-104-02.webp', cat: 'suites', label: 'Accessible Suite 104', span: '' },
       { src: 'assets/img/cafe-mesa.jpg', cat: 'breakfast', label: 'Cheese Bread, Tropical Fruit & Juice', span: '' },
       { src: 'assets/img/suites/deluxe-205-01.webp', cat: 'suites', label: 'Deluxe Suite 205 whirlpool bathtub', span: '' },
       { src: 'assets/img/suites/casal-03.webp', cat: 'suites', label: 'Couples Suite bathroom', span: '' }
