@@ -118,18 +118,18 @@ const SITE_CONFIG = {
         return `
           <article class="suite-card ${hidden}" data-category="${suite.category}" data-suite-id="${suite.id}">
             <div class="suite-card__media" data-open-suite="${suite.id}" role="button" tabindex="0" aria-label="${suite.name}">
-              <img src="${suite.photos[0]}" alt="${suite.name} — Pousada Velas do Forte" loading="lazy" />
+              ${suite.photos.length ? `<img src="${suite.photos[0]}" alt="${suite.name} — Pousada Velas do Forte" loading="lazy" />` : `<div class="suite-card__photo-pending">${dict.suitePhotoPending}</div>`}
               <div class="suite-card__tags">
                 <span class="suite-tag ${suite.highlight ? 'suite-tag--highlight' : ''}">${suite.tag}</span>
-                <span class="suite-tag">${suite.area}</span>
+                ${suite.area ? `<span class="suite-tag">${suite.area}</span>` : ''}
               </div>
-              <span class="suite-card__photo-count">
+              ${suite.photos.length ? `<span class="suite-card__photo-count">
                 <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="m21 15-5-5L5 21"/></svg>
                 ${suite.photos.length}
-              </span>
+              </span>` : ''}
             </div>
             <div class="suite-card__body">
-              <div class="suite-card__meta">
+              ${suite.capacity && suite.beds ? `<div class="suite-card__meta">
                 <span>
                   <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
                   ${suite.capacity}
@@ -138,7 +138,7 @@ const SITE_CONFIG = {
                   <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M2 4v16"/><path d="M2 8h18a2 2 0 0 1 2 2v10"/><path d="M2 17h20"/><path d="M6 8v9"/></svg>
                   ${suite.beds}
                 </span>
-              </div>
+              </div>` : ''}
               <h3 class="suite-card__title">${suite.name}</h3>
               <p class="suite-card__desc">${suite.desc}</p>
               <div class="suite-card__amenities">
@@ -180,7 +180,7 @@ const SITE_CONFIG = {
       const currentVal = state.selectedSuiteId || select.value || 'any';
       select.innerHTML =
         `<option value="any">${dict.suiteAnyOption}</option>` +
-        dict.suites.map((s) => `<option value="${s.id}">${s.name} (${s.capacity})</option>`).join('');
+        dict.suites.map((s) => `<option value="${s.id}">${s.name}${s.capacity ? ` (${s.capacity})` : ''}</option>`).join('');
       select.value = currentVal;
     }
   }
@@ -446,8 +446,12 @@ const SITE_CONFIG = {
 
     if (!modal || !mainImg) return;
 
-    mainImg.src = suite.photos[0];
-    mainImg.alt = suite.name;
+    const hasPhotos = suite.photos.length > 0;
+    const content = mainImg.closest(".suite-modal__content");
+    content.classList.toggle("suite-modal__content--no-photos", !hasPhotos);
+    if (hasPhotos) mainImg.src = suite.photos[0];
+    else mainImg.removeAttribute("src");
+    mainImg.alt = hasPhotos ? suite.name : "";
 
     thumbs.innerHTML = suite.photos
       .map(
@@ -460,7 +464,9 @@ const SITE_CONFIG = {
       .join('');
 
     title.textContent = suite.name;
-    meta.innerHTML = `<span>${suite.capacity}</span> · <span>${suite.area}</span> · <span>${suite.beds}</span>`;
+    const facts = [suite.capacity, suite.area, suite.beds].filter(Boolean);
+    meta.hidden = facts.length === 0;
+    meta.innerHTML = facts.map((fact) => `<span>${fact}</span>`).join(" · ");
     desc.textContent = suite.desc;
 
     const allItems = [...new Set([...suite.amenities, ...dict.allSuitesItems])];

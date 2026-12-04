@@ -2772,3 +2772,20 @@ ul {
     transform: none;
   }
 }
+
+/* A photo cannot be substituted with an image of another room. */
+.suite-card__photo-pending {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  padding: 3.5rem 1.2rem 1rem;
+  text-align: center;
+  color: var(--ink-muted);
+  background: linear-gradient(145deg, #eef5f5, #e0eeee);
+  font-size: .9rem;
+  font-weight: 700;
+}
+.suite-modal__content--no-photos { grid-template-columns: minmax(0, 1fr); }
+.suite-modal__content--no-photos .suite-modal__gallery,
+.suite-modal__content--no-photos #suiteModalMeta { display: none; }

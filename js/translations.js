@@ -24,7 +24,7 @@ window.VELAS_TRANSLATIONS = {
     heroBadgeRating: '★ 9,1 / 10 · 348 avaliações',
     heroBadgeBeach: '10 min a pé da Praia do Forte',
     heroTitle: 'Seu refúgio perto do mar no <em>coração do Braga</em>',
-    heroSubtitle: 'Apenas 9 suítes com clima acolhedor e familiar em Cabo Frio. Aproveite nossa piscina, jacuzzi para 7 lugares e café da manhã grátis — com condições exclusivas reservando direto pelo WhatsApp.',
+    heroSubtitle: 'Apenas 10 suítes com clima acolhedor e familiar em Cabo Frio. Aproveite nossa piscina, jacuzzi para 7 lugares e café da manhã grátis — com condições exclusivas reservando direto pelo WhatsApp.',
     heroOfferPixTitle: '10% OFF no PIX',
     heroOfferPixDesc: 'Desconto exclusivo reserva direta',
     heroOfferCardTitle: '3x sem juros',
@@ -72,7 +72,7 @@ window.VELAS_TRANSLATIONS = {
     directCard4Badge: 'Atendimento 9,4',
     directCard4Title: 'Contato Direto & Carinho',
     directCard4Desc: 'Fale direto com a nossa equipe para escolher a suíte ideal, tirar dúvidas sobre vagas e até combinar mimos em datas especiais.',
-    directBannerText: '<strong>Dica esperta:</strong> somos uma pousada intimista com apenas <strong>9 suítes</strong>. Em feriados e alta temporada, reserve direto com antecedência para garantir sua vaga com 10% OFF.',
+    directBannerText: '<strong>Dica esperta:</strong> somos uma pousada intimista com apenas <strong>10 suítes</strong>. Em feriados e alta temporada, reserve direto com antecedência para garantir sua vaga com 10% OFF.',
     directBannerBtn: 'Garantir minha cotação',
 
     suitesEyebrow: 'Nossas Acomodações',
@@ -82,6 +82,8 @@ window.VELAS_TRANSLATIONS = {
     filterCouples: 'Casais',
     filterFamily: 'Famílias (até 5)',
     filterAccessible: 'Acessível (PCD)',
+    filterDeluxe: 'Deluxe',
+    suitePhotoPending: 'Foto da suíte ainda não disponível',
     suiteBtnDetails: 'Ver fotos',
     suiteBtnQuote: 'Cotar no WhatsApp',
     suiteDirectPerk: '10% OFF no PIX · 3x s/ juros',
@@ -109,8 +111,8 @@ window.VELAS_TRANSLATIONS = {
 
     bentoPatioPill: 'Clima Intimista',
     bentoPatioTitle: 'Pátio Aconchegante & Ambiente Tranquilo',
-    bentoPatioDesc: 'Com apenas 9 suítes, oferecemos silêncio, segurança e um pátio ensolarado para ler, tomar um café ou relaxar sem a agitação de grandes hotéis.',
-    bentoPatioTags: ['Apenas 9 suítes', 'Pátio ao ar livre', 'Clima familiar'],
+    bentoPatioDesc: 'Com apenas 10 suítes, oferecemos silêncio, segurança e um pátio ensolarado para ler, tomar um café ou relaxar sem a agitação de grandes hotéis.',
+    bentoPatioTags: ['Apenas 10 suítes', 'Pátio ao ar livre', 'Clima familiar'],
 
     hlPetTitle: 'Pet Friendly (Pequeno Porte)',
     hlPetDesc: 'Seu amigo de pequeno porte é muito bem-vindo para curtir Cabo Frio com você.',
@@ -220,24 +222,11 @@ window.VELAS_TRANSLATIONS = {
 
     suites: [
       {
-        id: 'familiar-deluxe',
-        category: 'family',
-        tag: 'Mais espaçosa',
-        highlight: true,
-        name: 'Suíte Familiar Deluxe',
-        capacity: 'Até 5 hóspedes',
-        area: '15 m²',
-        beds: '1 Cama King/Queen + Beliche c/ auxiliar',
-        desc: 'Nossa categoria mais completa para famílias ou grupos de amigos. Conforto extra com cama principal espaçosa, beliche reforçado em madeira e ótimo aproveitamento de espaço.',
-        amenities: ['Até 5 pessoas', 'Ar-condicionado', 'TV tela plana', 'Frigobar', 'Wi-Fi grátis', 'Café incluso'],
-        photos: ['assets/img/suite-familiar-deluxe.jpg', 'assets/img/suite-familiar.jpg', 'assets/img/suite-interior.jpg', 'assets/img/banheiro-azul.jpg']
-      },
-      {
         id: 'duplo-varanda',
         category: 'couples',
         tag: 'Ideal para casais',
         highlight: true,
-        name: 'Quarto Duplo / Casal',
+        name: 'Suíte de Casal',
         capacity: 'Até 2 hóspedes',
         area: '11–15 m²',
         beds: '1 Cama King ou Queen',
@@ -246,11 +235,24 @@ window.VELAS_TRANSLATIONS = {
         photos: ['assets/img/suite-casal-varanda.jpg', 'assets/img/varanda-detalhe.jpg', 'assets/img/suite-tv-varanda.jpg', 'assets/img/banheiro-azul.jpg']
       },
       {
+        id: 'queen-acessivel',
+        category: 'accessible',
+        tag: 'Acessibilidade PCD',
+        highlight: false,
+        name: 'Suíte de Acessibilidade 104',
+        capacity: 'Até 5 hóspedes',
+        area: '15 m²',
+        beds: '1 Cama King/Queen + Sofá-cama / apoio',
+        desc: 'Acomodação adaptada para pessoas com mobilidade reduzida, com circulação facilitada, barras de apoio no banheiro e todo o aconchego padrão da Pousada Velas do Forte.',
+        amenities: ['Acesso PCD', 'Barras de apoio', 'Até 5 pessoas', 'Ar-condicionado', 'Frigobar', 'Wi-Fi grátis'],
+        photos: ['assets/img/suite-acessivel.jpg', 'assets/img/suite-interior.jpg', 'assets/img/suite-tv-varanda.jpg']
+      },
+      {
         id: 'suite-familiar',
         category: 'family',
         tag: 'Custo-benefício',
         highlight: false,
-        name: 'Suíte Familiar',
+        name: 'Suíte Família',
         capacity: 'Até 5 hóspedes',
         area: '14 m²',
         beds: '1 Cama King/Queen + Beliche',
@@ -259,17 +261,14 @@ window.VELAS_TRANSLATIONS = {
         photos: ['assets/img/suite-familiar.jpg', 'assets/img/suite-interior.jpg', 'assets/img/suite-familiar-deluxe.jpg']
       },
       {
-        id: 'queen-acessivel',
-        category: 'accessible',
-        tag: 'Acessibilidade PCD',
-        highlight: false,
-        name: 'Suíte Queen Acessível',
-        capacity: 'Até 5 hóspedes',
-        area: '15 m²',
-        beds: '1 Cama King/Queen + Sofá-cama / apoio',
-        desc: 'Acomodação adaptada para pessoas com mobilidade reduzida, com circulação facilitada, barras de apoio no banheiro e todo o aconchego padrão da Pousada Velas do Forte.',
-        amenities: ['Acesso PCD', 'Barras de apoio', 'Até 5 pessoas', 'Ar-condicionado', 'Frigobar', 'Wi-Fi grátis'],
-        photos: ['assets/img/suite-acessivel.jpg', 'assets/img/suite-interior.jpg', 'assets/img/suite-tv-varanda.jpg']
+        id: 'familiar-deluxe',
+        category: 'deluxe',
+        tag: 'Hidromassagem',
+        highlight: true,
+        name: 'Suíte Deluxe 205 com Banheira de Hidromassagem',
+        desc: 'Suíte com banheira de hidromassagem privativa. Consulte a recepção para saber disponibilidade e capacidade.',
+        amenities: ['Hidromassagem'],
+        photos: []
       }
     ],
 
@@ -279,7 +278,7 @@ window.VELAS_TRANSLATIONS = {
       { src: 'assets/img/cafe-buffet.jpg', cat: 'breakfast', label: 'Buffet de Café da Manhã (8h às 10h)', span: '' },
       { src: 'assets/img/suite-casal-varanda.jpg', cat: 'suites', label: 'Quarto Casal com acesso à varanda', span: '' },
       { src: 'assets/img/jacuzzi-deck.jpg', cat: 'leisure', label: 'Jacuzzi 7 lugares em deck de madeira', span: '' },
-      { src: 'assets/img/suite-familiar-deluxe.jpg', cat: 'suites', label: 'Suíte Familiar Deluxe (até 5 pessoas)', span: 'wide' },
+      { src: 'assets/img/suite-familiar-deluxe.jpg', cat: 'suites', label: 'Suíte da pousada', span: 'wide' },
       { src: 'assets/img/cafe-bolos.jpg', cat: 'breakfast', label: 'Bolos caseiros fresquinhos toda manhã', span: '' },
       { src: 'assets/img/vista-aerea.jpg', cat: 'facade', label: 'Vista aérea: energia solar e vagas frontais', span: '' },
       { src: 'assets/img/salao-cafe.jpg', cat: 'breakfast', label: 'Salão do café da manhã', span: 'wide' },
@@ -395,7 +394,7 @@ window.VELAS_TRANSLATIONS = {
     heroBadgeRating: '★ 9,1 / 10 · 348 reseñas',
     heroBadgeBeach: 'A 10 min a pie de Praia do Forte',
     heroTitle: 'Tu refugio junto al mar en el <em>corazón de Braga</em>',
-    heroSubtitle: 'Solo 9 suites con ambiente cálido y familiar en Cabo Frio. Disfrutá nuestra piscina, jacuzzi para 7 personas y desayuno incluido — con beneficios exclusivos reservando directo por WhatsApp.',
+    heroSubtitle: 'Solo 10 suites con ambiente cálido y familiar en Cabo Frio. Disfrutá nuestra piscina, jacuzzi para 7 personas y desayuno incluido — con beneficios exclusivos reservando directo por WhatsApp.',
     heroOfferPixTitle: '10% OFF en PIX',
     heroOfferPixDesc: 'Descuento exclusivo reserva directa',
     heroOfferCardTitle: '3 cuotas sin interés',
@@ -443,7 +442,7 @@ window.VELAS_TRANSLATIONS = {
     directCard4Badge: 'Atención 9,4',
     directCard4Title: 'Trato Directo y Cercano',
     directCard4Desc: 'Hablá directo con nuestro equipo (atendemos en español) para elegir la suite ideal y recibir consejos locales.',
-    directBannerText: '<strong>Consejo:</strong> somos una posada íntima de solo <strong>9 suites</strong>. En verano y feriados, reservá directo con anticipación y asegurá tu 10% OFF.',
+    directBannerText: '<strong>Consejo:</strong> somos una posada íntima de solo <strong>10 suites</strong>. En verano y feriados, reservá directo con anticipación y asegurá tu 10% OFF.',
     directBannerBtn: 'Pedir mi cotización',
 
     suitesEyebrow: 'Nuestras Habitaciones',
@@ -453,6 +452,8 @@ window.VELAS_TRANSLATIONS = {
     filterCouples: 'Parejas',
     filterFamily: 'Familias (hasta 5)',
     filterAccessible: 'Accesible (PMR)',
+    filterDeluxe: 'Deluxe',
+    suitePhotoPending: 'Foto de la suite aún no disponible',
     suiteBtnDetails: 'Ver fotos',
     suiteBtnQuote: 'Cotizar WhatsApp',
     suiteDirectPerk: '10% OFF PIX · 3 cuotas s/i',
@@ -480,8 +481,8 @@ window.VELAS_TRANSLATIONS = {
 
     bentoPatioPill: 'Ambiente Íntimo',
     bentoPatioTitle: 'Patio Soleado & Tranquilidad',
-    bentoPatioDesc: 'Con solo 9 suites, garantizamos descanso, tranquilidad y trato familiar, lejos del ruido de los grandes hoteles.',
-    bentoPatioTags: ['Solo 9 suites', 'Patio al aire libre', 'Ambiente familiar'],
+    bentoPatioDesc: 'Con solo 10 suites, garantizamos descanso, tranquilidad y trato familiar, lejos del ruido de los grandes hoteles.',
+    bentoPatioTags: ['Solo 10 suites', 'Patio al aire libre', 'Ambiente familiar'],
 
     hlPetTitle: 'Pet Friendly (Porte Pequeño)',
     hlPetDesc: 'Tu mascota pequeña es bienvenida para disfrutar Cabo Frio con vos.',
@@ -591,30 +592,30 @@ window.VELAS_TRANSLATIONS = {
 
     suites: [
       {
-        id: 'familiar-deluxe',
-        category: 'family',
-        tag: 'Más espaciosa',
-        highlight: true,
-        name: 'Suite Familiar Deluxe',
-        capacity: 'Hasta 5 huéspedes',
-        area: '15 m²',
-        beds: '1 Cama King/Queen + Cucheta con auxiliar',
-        desc: 'Nuestra categoría más completa para familias o amigos. Gran comodidad con cama principal amplia, cucheta de madera resistente y excelente distribución.',
-        amenities: ['Hasta 5 personas', 'Aire acondicionado', 'TV pantalla plana', 'Frigobar', 'Wi-Fi gratis', 'Desayuno incluido'],
-        photos: ['assets/img/suite-familiar-deluxe.jpg', 'assets/img/suite-familiar.jpg', 'assets/img/suite-interior.jpg', 'assets/img/banheiro-azul.jpg']
-      },
-      {
         id: 'duplo-varanda',
         category: 'couples',
         tag: 'Ideal parejas',
         highlight: true,
-        name: 'Habitación Doble / Pareja',
+        name: 'Suite para Parejas',
         capacity: 'Hasta 2 huéspedes',
         area: '11–15 m²',
         beds: '1 Cama King o Queen',
         desc: 'Ambiente cálido y luminoso para disfrutar Cabo Frio en pareja. Pisos de madera, ropa de cama confortable y unidades con encantador balcón (según disponibilidad).',
         amenities: ['Pareja (2 personas)', 'Aire acondicionado', 'Opciones con balcón', 'TV pantalla plana', 'Frigobar', 'Wi-Fi gratis'],
         photos: ['assets/img/suite-casal-varanda.jpg', 'assets/img/varanda-detalhe.jpg', 'assets/img/suite-tv-varanda.jpg', 'assets/img/banheiro-azul.jpg']
+      },
+      {
+        id: 'queen-acessivel',
+        category: 'accessible',
+        tag: 'Accesible PMR',
+        highlight: false,
+        name: 'Suite Accesible 104',
+        capacity: 'Hasta 5 huéspedes',
+        area: '15 m²',
+        beds: '1 Cama King/Queen + Sofá cama',
+        desc: 'Habitación adaptada para personas con movilidad reducida, con fácil circulación, barras de apoyo en el baño y todo el confort de Pousada Velas do Forte.',
+        amenities: ['Acceso PMR', 'Barras de apoyo', 'Hasta 5 personas', 'Aire acondicionado', 'Frigobar', 'Wi-Fi gratis'],
+        photos: ['assets/img/suite-acessivel.jpg', 'assets/img/suite-interior.jpg', 'assets/img/suite-tv-varanda.jpg']
       },
       {
         id: 'suite-familiar',
@@ -630,17 +631,14 @@ window.VELAS_TRANSLATIONS = {
         photos: ['assets/img/suite-familiar.jpg', 'assets/img/suite-interior.jpg', 'assets/img/suite-familiar-deluxe.jpg']
       },
       {
-        id: 'queen-acessivel',
-        category: 'accessible',
-        tag: 'Accesible PMR',
-        highlight: false,
-        name: 'Suite Queen Accesible',
-        capacity: 'Hasta 5 huéspedes',
-        area: '15 m²',
-        beds: '1 Cama King/Queen + Sofá cama',
-        desc: 'Habitación adaptada para personas con movilidad reducida, con fácil circulación, barras de apoyo en el baño y todo el confort de Pousada Velas do Forte.',
-        amenities: ['Acceso PMR', 'Barras de apoyo', 'Hasta 5 personas', 'Aire acondicionado', 'Frigobar', 'Wi-Fi gratis'],
-        photos: ['assets/img/suite-acessivel.jpg', 'assets/img/suite-interior.jpg', 'assets/img/suite-tv-varanda.jpg']
+        id: 'familiar-deluxe',
+        category: 'deluxe',
+        tag: 'Hidromasaje',
+        highlight: true,
+        name: 'Suite Deluxe 205 con Bañera de Hidromasaje',
+        desc: 'Suite con bañera privada de hidromasaje. Consultá con recepción por disponibilidad y capacidad.',
+        amenities: ['Hidromasaje'],
+        photos: []
       }
     ],
 
@@ -650,7 +648,7 @@ window.VELAS_TRANSLATIONS = {
       { src: 'assets/img/cafe-buffet.jpg', cat: 'breakfast', label: 'Buffet de Desayuno (8h a 10h)', span: '' },
       { src: 'assets/img/suite-casal-varanda.jpg', cat: 'suites', label: 'Habitación Pareja con balcón', span: '' },
       { src: 'assets/img/jacuzzi-deck.jpg', cat: 'leisure', label: 'Jacuzzi 7 plazas en deck de madera', span: '' },
-      { src: 'assets/img/suite-familiar-deluxe.jpg', cat: 'suites', label: 'Suite Familiar Deluxe (hasta 5 personas)', span: 'wide' },
+      { src: 'assets/img/suite-familiar-deluxe.jpg', cat: 'suites', label: 'Suite de la posada', span: 'wide' },
       { src: 'assets/img/cafe-bolos.jpg', cat: 'breakfast', label: 'Tortas caseras recién hechas cada mañana', span: '' },
       { src: 'assets/img/vista-aerea.jpg', cat: 'facade', label: 'Vista aérea: energía solar y estacionamiento', span: '' },
       { src: 'assets/img/salao-cafe.jpg', cat: 'breakfast', label: 'Salón de desayuno', span: 'wide' },
@@ -766,7 +764,7 @@ window.VELAS_TRANSLATIONS = {
     heroBadgeRating: '★ 9.1 / 10 · 348 reviews',
     heroBadgeBeach: '10 min walk to Praia do Forte',
     heroTitle: 'Your coastal retreat in the <em>heart of Braga</em>',
-    heroSubtitle: 'An intimate 9-suite guesthouse in Cabo Frio. Unwind by our outdoor pool, 7-seat Jacuzzi, and complimentary homemade breakfast — with exclusive direct-booking perks on WhatsApp.',
+    heroSubtitle: 'An intimate 10-suite guesthouse in Cabo Frio. Unwind by our outdoor pool, 7-seat Jacuzzi, and complimentary homemade breakfast — with exclusive direct-booking perks on WhatsApp.',
     heroOfferPixTitle: '10% OFF via PIX',
     heroOfferPixDesc: 'Exclusive direct-booking rate',
     heroOfferCardTitle: '3x interest-free',
@@ -814,7 +812,7 @@ window.VELAS_TRANSLATIONS = {
     directCard4Badge: '9.4 Rated Staff',
     directCard4Title: 'Personal Human Care',
     directCard4Desc: 'Chat directly with our hosts to pick the ideal suite, check parking, or arrange special celebrations.',
-    directBannerText: '<strong>Good to know:</strong> we are an intimate <strong>9-suite</strong> pousada. For weekends and summer holidays, book direct early to lock in your room with 10% OFF.',
+    directBannerText: '<strong>Good to know:</strong> we are an intimate <strong>10-suite</strong> pousada. For weekends and summer holidays, book direct early to lock in your room with 10% OFF.',
     directBannerBtn: 'Request my quote',
 
     suitesEyebrow: 'Our Accommodations',
@@ -824,6 +822,8 @@ window.VELAS_TRANSLATIONS = {
     filterCouples: 'Couples',
     filterFamily: 'Families (up to 5)',
     filterAccessible: 'Accessible',
+    filterDeluxe: 'Deluxe',
+    suitePhotoPending: 'Suite photo not yet available',
     suiteBtnDetails: 'View photos',
     suiteBtnQuote: 'WhatsApp Quote',
     suiteDirectPerk: '10% OFF PIX · 3x interest-free',
@@ -851,8 +851,8 @@ window.VELAS_TRANSLATIONS = {
 
     bentoPatioPill: 'Intimate Atmosphere',
     bentoPatioTitle: 'Sunlit Courtyard & Quiet Stays',
-    bentoPatioDesc: 'With only 9 suites, you enjoy calm mornings, attentive hospitality, and a charming open-air patio away from crowded resorts.',
-    bentoPatioTags: ['Only 9 suites', 'Garden patio', 'Family-friendly'],
+    bentoPatioDesc: 'With only 10 suites, you enjoy calm mornings, attentive hospitality, and a charming open-air patio away from crowded resorts.',
+    bentoPatioTags: ['Only 10 suites', 'Garden patio', 'Family-friendly'],
 
     hlPetTitle: 'Pet Friendly (Small Pets)',
     hlPetDesc: 'Small-breed pets are welcome to enjoy Cabo Frio right alongside you.',
@@ -962,30 +962,30 @@ window.VELAS_TRANSLATIONS = {
 
     suites: [
       {
-        id: 'familiar-deluxe',
-        category: 'family',
-        tag: 'Most spacious',
-        highlight: true,
-        name: 'Deluxe Family Suite',
-        capacity: 'Up to 5 guests',
-        area: '15 m²',
-        beds: '1 King/Queen Bed + Wooden Bunk & Trundle',
-        desc: 'Our most complete category for families or small groups. Generous main bed, sturdy wooden bunk bed, warm wood flooring, and thoughtful layout.',
-        amenities: ['Up to 5 guests', 'Air conditioning', 'Flat-screen TV', 'Minibar', 'Free Wi-Fi', 'Breakfast included'],
-        photos: ['assets/img/suite-familiar-deluxe.jpg', 'assets/img/suite-familiar.jpg', 'assets/img/suite-interior.jpg', 'assets/img/banheiro-azul.jpg']
-      },
-      {
         id: 'duplo-varanda',
         category: 'couples',
         tag: 'Couples favorite',
         highlight: true,
-        name: 'Double / Couple Room',
+        name: 'Couples Suite',
         capacity: 'Up to 2 guests',
         area: '11–15 m²',
         beds: '1 King or Queen Bed',
         desc: 'Bright, cozy ambiance crafted for couples enjoying Cabo Frio. Warm timber floors, crisp linens, AC, and units with a charming bistro balcony (subject to availability).',
         amenities: ['Couple (2 guests)', 'Air conditioning', 'Balcony options', 'Flat-screen TV', 'Minibar', 'Free Wi-Fi'],
         photos: ['assets/img/suite-casal-varanda.jpg', 'assets/img/varanda-detalhe.jpg', 'assets/img/suite-tv-varanda.jpg', 'assets/img/banheiro-azul.jpg']
+      },
+      {
+        id: 'queen-acessivel',
+        category: 'accessible',
+        tag: 'Accessible',
+        highlight: false,
+        name: 'Accessible Suite 104',
+        capacity: 'Up to 5 guests',
+        area: '15 m²',
+        beds: '1 King/Queen Bed + Sofa Bed',
+        desc: 'Thoughtfully adapted for guests with reduced mobility, featuring easy circulation, bathroom grab bars, and full Velas do Forte comfort.',
+        amenities: ['Wheelchair access', 'Grab bars', 'Up to 5 guests', 'Air conditioning', 'Minibar', 'Free Wi-Fi'],
+        photos: ['assets/img/suite-acessivel.jpg', 'assets/img/suite-interior.jpg', 'assets/img/suite-tv-varanda.jpg']
       },
       {
         id: 'suite-familiar',
@@ -1001,17 +1001,14 @@ window.VELAS_TRANSLATIONS = {
         photos: ['assets/img/suite-familiar.jpg', 'assets/img/suite-interior.jpg', 'assets/img/suite-familiar-deluxe.jpg']
       },
       {
-        id: 'queen-acessivel',
-        category: 'accessible',
-        tag: 'Accessible',
-        highlight: false,
-        name: 'Accessible Queen Suite',
-        capacity: 'Up to 5 guests',
-        area: '15 m²',
-        beds: '1 King/Queen Bed + Sofa Bed',
-        desc: 'Thoughtfully adapted for guests with reduced mobility, featuring easy circulation, bathroom grab bars, and full Velas do Forte comfort.',
-        amenities: ['Wheelchair access', 'Grab bars', 'Up to 5 guests', 'Air conditioning', 'Minibar', 'Free Wi-Fi'],
-        photos: ['assets/img/suite-acessivel.jpg', 'assets/img/suite-interior.jpg', 'assets/img/suite-tv-varanda.jpg']
+        id: 'familiar-deluxe',
+        category: 'deluxe',
+        tag: 'Whirlpool bathtub',
+        highlight: true,
+        name: 'Deluxe Suite 205 with Whirlpool Bathtub',
+        desc: 'Suite with a private whirlpool bathtub. Contact the front desk for availability and occupancy.',
+        amenities: ['Whirlpool bathtub'],
+        photos: []
       }
     ],
 
@@ -1021,7 +1018,7 @@ window.VELAS_TRANSLATIONS = {
       { src: 'assets/img/cafe-buffet.jpg', cat: 'breakfast', label: 'Complimentary Breakfast Buffet (8–10 AM)', span: '' },
       { src: 'assets/img/suite-casal-varanda.jpg', cat: 'suites', label: 'Couple Room with Balcony', span: '' },
       { src: 'assets/img/jacuzzi-deck.jpg', cat: 'leisure', label: '7-Seat Jacuzzi on Covered Timber Deck', span: '' },
-      { src: 'assets/img/suite-familiar-deluxe.jpg', cat: 'suites', label: 'Deluxe Family Suite (up to 5 guests)', span: 'wide' },
+      { src: 'assets/img/suite-familiar-deluxe.jpg', cat: 'suites', label: 'Guesthouse suite', span: 'wide' },
       { src: 'assets/img/cafe-bolos.jpg', cat: 'breakfast', label: 'Freshly Baked Homemade Cakes', span: '' },
       { src: 'assets/img/vista-aerea.jpg', cat: 'facade', label: 'Aerial View: Solar Panels & Front Parking', span: '' },
       { src: 'assets/img/salao-cafe.jpg', cat: 'breakfast', label: 'Bright Breakfast Lounge', span: 'wide' },
