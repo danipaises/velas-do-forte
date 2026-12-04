@@ -5,8 +5,8 @@
 
 window.VELAS_TRANSLATIONS = {
   pt: {
-    metaTitle: 'Pousada Velas do Forte | Cabo Frio – RJ · Reserve Direto com 10% OFF no PIX',
-    metaDesc: 'Pousada aconchegante no coração do Braga, a 10 minutos a pé da Praia do Forte. Piscina, Jacuzzi para 7 lugares, café da manhã grátis e 10% OFF reservando direto no PIX.',
+    metaTitle: 'Pousada Velas do Forte | Perto da Praia do Forte, Cabo Frio',
+    metaDesc: 'Pousada no Braga, em Cabo Frio, a 10 minutos a pé da Praia do Forte. Tem suíte família, suíte com hidromassagem, piscina e café da manhã. Reserve direto.',
 
     ribbonPix: '10% OFF no PIX reservando direto',
     ribbonCard: 'Até 3x sem juros no cartão',
@@ -382,7 +382,7 @@ window.VELAS_TRANSLATIONS = {
   },
 
   es: {
-    metaTitle: 'Pousada Velas do Forte | Cabo Frio – Brasil · 10% OFF Reservando Directo',
+    metaTitle: 'Pousada Velas do Forte | Cerca de Praia do Forte, Cabo Frio',
     metaDesc: 'Posada acogedora en el corazón de Braga, a 10 minutos a pie de Praia do Forte. Piscina, Jacuzzi para 7 personas, desayuno incluido y 10% OFF pagando por PIX.',
 
     ribbonPix: '10% OFF en PIX reservando directo',
@@ -759,7 +759,7 @@ window.VELAS_TRANSLATIONS = {
   },
 
   en: {
-    metaTitle: 'Pousada Velas do Forte | Cabo Frio, Brazil · 10% OFF Direct Booking',
+    metaTitle: 'Pousada Velas do Forte | Near Praia do Forte, Cabo Frio',
     metaDesc: 'Boutique guesthouse in the heart of Braga, a 10-minute walk to Praia do Forte. Pool, 7-seat Jacuzzi, complimentary breakfast, and 10% OFF direct PIX booking.',
 
     ribbonPix: '10% OFF via PIX on direct bookings',
